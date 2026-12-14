@@ -1,0 +1,199 @@
+{
+  "revisions": {
+    "parsebench_gold": "c09a5adbece6786e5c09eb7d9c012b22e83cadaa",
+    "parsebench_results": "eaebfa6dc75da2493e67c295409f9141f8287587",
+    "parsebench_code": "b109da5caef97ca6391fde4744843f61b173bc78",
+    "pubtabnet_code": "8ffde9024bd331f5a61c3c549fdf30dd3c3e43a5",
+    "ohr_annotations": "1f421eb428f9f5b8ac0bc8064d6ad1f13fab7af7",
+    "ohr_retrieval": "7f833e3eda9a571a9ea545a8f6d476fa1685033d"
+  },
+  "files": [
+    {
+      "path": "data/gold.jsonl",
+      "url": "https://huggingface.co/datasets/llamaindex/ParseBench/resolve/c09a5adbece6786e5c09eb7d9c012b22e83cadaa/table.jsonl",
+      "scope": "bundled",
+      "sha256": "66129fcc9e68ae0bf40e7d41f540002ceff9bedf46d6dafff2321ba2b7ab5231"
+    },
+    {
+      "path": "data/pipelines.jsonl",
+      "url": "https://huggingface.co/datasets/llamaindex/ParseBench-results/resolve/eaebfa6dc75da2493e67c295409f9141f8287587/pipelines.jsonl",
+      "scope": "bundled",
+      "sha256": "9f545e07d58c91ff9abc224f9cfda095c7e82823a0434b67c50eff117ebff0c3"
+    },
+    {
+      "path": "data/leaderboard.csv",
+      "url": "https://raw.githubusercontent.com/run-llama/ParseBench/b109da5caef97ca6391fde4744843f61b173bc78/leaderboard.csv",
+      "scope": "bundled",
+      "sha256": "cd4317ae840268a1ca6e3916e442a800e99c773edcc70c39edb1404131db24ec"
+    },
+    {
+      "path": "data/results/anthropic_opus_5_5_effort_high_parse_with_layout_file/table.jsonl",
+      "url": "https://huggingface.co/datasets/llamaindex/ParseBench-results/resolve/eaebfa6dc75da2493e67c295409f9141f8287587/results/anthropic_opus_5_5_effort_high_parse_with_layout_file/table.jsonl",
+      "scope": "qa",
+      "sha256": "ab2d972c9495f3fa6a3567d0b1f9a5c93196cd1822d8e8d4ae724b4ab7502edb"
+    },
+    {
+      "path": "data/results/llamaparse_agentic_plus/table.jsonl",
+      "url": "https://huggingface.co/datasets/llamaindex/ParseBench-results/resolve/eaebfa6dc75da2493e67c295409f9141f8287587/results/llamaparse_agentic_plus/table.jsonl",
+      "scope": "qa",
+      "sha256": "cd963355dda73c01e0375c8826a350146fb577d4b04d7ff32a96cfbcac5167df"
+    },
+    {
+      "path": "data/results/openai_gpt_6_astra_reasoning_low_parse_with_layout_file/table.jsonl",
+      "url": "https://huggingface.co/datasets/llamaindex/ParseBench-results/resolve/eaebfa6dc75da2493e67c295409f9141f8287587/results/openai_gpt_6_astra_reasoning_low_parse_with_layout_file/table.jsonl",
+      "scope": "qa",
+      "sha256": "1818da05353152d406101dd9812342e4308920322e4073424d989f69ea0ada32"
+    },
+    {
+      "path": "data/results/oi_parser/table.jsonl",
+      "url": "https://huggingface.co/datasets/llamaindex/ParseBench-results/resolve/eaebfa6dc75da2493e67c295409f9141f8287587/results/oi_parser/table.jsonl",
+      "scope": "qa",
+      "sha256": "6e1646fe1b3301d748034246ba3b7b600818f4c71139b1a133a0e49379475b70"
+    },
+    {
+      "path": "data/results/google_gemini_3_flash_thinking_high_parse_with_layout_file/table.jsonl",
+      "url": "https://huggingface.co/datasets/llamaindex/ParseBench-results/resolve/eaebfa6dc75da2493e67c295409f9141f8287587/results/google_gemini_3_flash_thinking_high_parse_with_layout_file/table.jsonl",
+      "scope": "case",
+      "sha256": "737a2c3f2f7c6e7aec0760504150c904f86ce7469ca12ac2c94643efbb086729"
+    },
+    {
+      "path": "data/results/datalab_balanced/table.jsonl",
+      "url": "https://huggingface.co/datasets/llamaindex/ParseBench-results/resolve/eaebfa6dc75da2493e67c295409f9141f8287587/results/datalab_balanced/table.jsonl",
+      "scope": "qa",
+      "sha256": "3b4462955da1c791bf2997c04db2066f4937e64b0f753e76f25f5a0ea91a7c3a"
+    },
+    {
+      "path": "data/results/pulse_ultra_2/table.jsonl",
+      "url": "https://huggingface.co/datasets/llamaindex/ParseBench-results/resolve/eaebfa6dc75da2493e67c295409f9141f8287587/results/pulse_ultra_2/table.jsonl",
+      "scope": "case",
+      "sha256": "2818186ebea1aec9632f9fdf0fcf75d8045f2413ce2d047fb6e785534c7b22da"
+    },
+    {
+      "path": "data/results/upstage_dpe_v2/table.jsonl",
+      "url": "https://huggingface.co/datasets/llamaindex/ParseBench-results/resolve/eaebfa6dc75da2493e67c295409f9141f8287587/results/upstage_dpe_v2/table.jsonl",
+      "scope": "qa",
+      "sha256": "d830ec1766820b66c18a65962796d2a2a796d66b9a3e36a9593af484f37a69cf"
+    },
+    {
+      "path": "data/results/chandra2_vllm/table.jsonl",
+      "url": "https://huggingface.co/datasets/llamaindex/ParseBench-results/resolve/eaebfa6dc75da2493e67c295409f9141f8287587/results/chandra2_vllm/table.jsonl",
+      "scope": "qa",
+      "sha256": "d518509104fcd1c57dfa4a3f0f2dfc2fdd52ac4513a8ca427cf72b62952a1782"
+    },
+    {
+      "path": "data/results/glm_5_3_flash_parse_with_layout_file/table.jsonl",
+      "url": "https://huggingface.co/datasets/llamaindex/ParseBench-results/resolve/eaebfa6dc75da2493e67c295409f9141f8287587/results/glm_5_3_flash_parse_with_layout_file/table.jsonl",
+      "scope": "qa",
+      "sha256": "79e78f095c4de4cb9858051f920165194d4110908c7d6453ffcf748a7673811c"
+    },
+    {
+      "path": "data/results/anyformat_standard/table.jsonl",
+      "url": "https://huggingface.co/datasets/llamaindex/ParseBench-results/resolve/eaebfa6dc75da2493e67c295409f9141f8287587/results/anyformat_standard/table.jsonl",
+      "scope": "offline",
+      "sha256": "27fc026564e1babfe8ef8f773b1f5eb928fcfe8a717fe6f1889bb7bf8df74bfb"
+    },
+    {
+      "path": "data/results/databricks_ai_parse/table.jsonl",
+      "url": "https://huggingface.co/datasets/llamaindex/ParseBench-results/resolve/eaebfa6dc75da2493e67c295409f9141f8287587/results/databricks_ai_parse/table.jsonl",
+      "scope": "offline",
+      "sha256": "7eeeebfb772cd2dde95ceb587072ed6a6e5d32942183f9cc8fc1ef231e907003"
+    },
+    {
+      "path": "data/results/infinity_parser2_pro/table.jsonl",
+      "url": "https://huggingface.co/datasets/llamaindex/ParseBench-results/resolve/eaebfa6dc75da2493e67c295409f9141f8287587/results/infinity_parser2_pro/table.jsonl",
+      "scope": "offline",
+      "sha256": "d9c22af0c2ae57b744e1f8583226e11228ff87e4b873615a7bc953ff9686b854"
+    },
+    {
+      "path": "data/results/kdl_frontier_nano_v2/table.jsonl",
+      "url": "https://huggingface.co/datasets/llamaindex/ParseBench-results/resolve/eaebfa6dc75da2493e67c295409f9141f8287587/results/kdl_frontier_nano_v2/table.jsonl",
+      "scope": "offline",
+      "sha256": "b0b4bc8ee1235b5b06f421598c7cb38976fdaed73817ce3f76363846c31e4032"
+    },
+    {
+      "path": "data/results/azure_di_layout/table.jsonl",
+      "url": "https://huggingface.co/datasets/llamaindex/ParseBench-results/resolve/eaebfa6dc75da2493e67c295409f9141f8287587/results/azure_di_layout/table.jsonl",
+      "scope": "qa",
+      "sha256": "e8bcacc211b319f0a33dba2c016826d038ef5c99ae2dc3409ce367d89560b908"
+    },
+    {
+      "path": "data/results/extend_parse_2/table.jsonl",
+      "url": "https://huggingface.co/datasets/llamaindex/ParseBench-results/resolve/eaebfa6dc75da2493e67c295409f9141f8287587/results/extend_parse_2/table.jsonl",
+      "scope": "offline",
+      "sha256": "c1bf13ed76540f9438c3c1060bbe2bc8843ab5fdda32b0585aa544dfe893eb2d"
+    },
+    {
+      "path": "data/results/dots_ocr_1_5_parse/table.jsonl",
+      "url": "https://huggingface.co/datasets/llamaindex/ParseBench-results/resolve/eaebfa6dc75da2493e67c295409f9141f8287587/results/dots_ocr_1_5_parse/table.jsonl",
+      "scope": "offline",
+      "sha256": "24cac1c2e4152584c2083247b0b307d09d4701374f0f82d4e77ce527b200bce7"
+    },
+    {
+      "path": "data/results/reducto_r1/table.jsonl",
+      "url": "https://huggingface.co/datasets/llamaindex/ParseBench-results/resolve/eaebfa6dc75da2493e67c295409f9141f8287587/results/reducto_r1/table.jsonl",
+      "scope": "offline",
+      "sha256": "70e5913341b1d887f43ce4422261dd7041946559f672271085f4f8e02a8e024d"
+    },
+    {
+      "path": "data/results/lightonocr3_1b_vllm/table.jsonl",
+      "url": "https://huggingface.co/datasets/llamaindex/ParseBench-results/resolve/eaebfa6dc75da2493e67c295409f9141f8287587/results/lightonocr3_1b_vllm/table.jsonl",
+      "scope": "offline",
+      "sha256": "c6dd2e3e8fe517a9e63597be56f097e2721377277720050723c6c533609b16a5"
+    },
+    {
+      "path": "data/results/nemotron_parse_3_5_sdk/table.jsonl",
+      "url": "https://huggingface.co/datasets/llamaindex/ParseBench-results/resolve/eaebfa6dc75da2493e67c295409f9141f8287587/results/nemotron_parse_3_5_sdk/table.jsonl",
+      "scope": "offline",
+      "sha256": "be93a9332fae921d8b39d7345ba32272aa93609eabf222a2894c320da3892bc9"
+    },
+    {
+      "path": "data/pubtabnet/metric.py",
+      "url": "https://raw.githubusercontent.com/ibm-aur-nlp/PubTabNet/8ffde9024bd331f5a61c3c549fdf30dd3c3e43a5/src/metric.py",
+      "scope": "bundled",
+      "sha256": "a9aedd313678b42e55b06c4b0a365d658ef495aaf3abb7fd6012a6e9f334f9f9"
+    },
+    {
+      "path": "data/pubtabnet/parallel.py",
+      "url": "https://raw.githubusercontent.com/ibm-aur-nlp/PubTabNet/8ffde9024bd331f5a61c3c549fdf30dd3c3e43a5/src/parallel.py",
+      "scope": "bundled",
+      "sha256": "a839481069ebc8a437f812c521e268301c225c6b8d36a1c0c4b3e7c69bad682c"
+    },
+    {
+      "path": "data/ohr/qas_v2.json",
+      "url": "https://api.github.com/repos/opendatalab/OHR-Bench/contents/data/qas_v2.json?ref=1f421eb428f9f5b8ac0bc8064d6ad1f13fab7af7",
+      "github_api": "repos/opendatalab/OHR-Bench/contents/data/qas_v2.json?ref=1f421eb428f9f5b8ac0bc8064d6ad1f13fab7af7",
+      "scope": "ohr",
+      "sha256": "45b2cfe2db7986c3912eccc8b87a5692846c9e84f801c4d5a63aa91a105d55ad"
+    },
+    {
+      "path": "data/ohr/retrieval.zip",
+      "url": "https://huggingface.co/datasets/opendatalab/OHR-Bench/resolve/7f833e3eda9a571a9ea545a8f6d476fa1685033d/retrieval.zip",
+      "scope": "ohr",
+      "sha256": "e08659c119233a79b033bad2e14bb5b57b8d3a3a943c053d1b10fa2992fc16b9"
+    },
+    {
+      "path": "licenses/ParseBench-APACHE-2.0.txt",
+      "url": "https://raw.githubusercontent.com/run-llama/ParseBench/b109da5caef97ca6391fde4744843f61b173bc78/LICENSE",
+      "scope": "bundled",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "licenses/PubTabNet-APACHE-2.0.txt",
+      "url": "https://raw.githubusercontent.com/ibm-aur-nlp/PubTabNet/8ffde9024bd331f5a61c3c549fdf30dd3c3e43a5/src/LICENSE",
+      "scope": "bundled",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "licenses/ParseBench-dataset-card.md",
+      "url": "https://huggingface.co/datasets/llamaindex/ParseBench/resolve/c09a5adbece6786e5c09eb7d9c012b22e83cadaa/README.md",
+      "scope": "bundled",
+      "sha256": "58bd75185fdf3a30148824adef1ada502195cc973ac7c75f35245f25527909d3"
+    },
+    {
+      "path": "licenses/ParseBench-results-dataset-card.md",
+      "url": "https://huggingface.co/datasets/llamaindex/ParseBench-results/resolve/eaebfa6dc75da2493e67c295409f9141f8287587/README.md",
+      "scope": "bundled",
+      "sha256": "6199f7bbf37586627a5ae23e87085cc7c5b550b9cd3da3fbc797651f21ac8352"
+    }
+  ]
+}

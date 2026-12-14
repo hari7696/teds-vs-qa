@@ -1,0 +1,418 @@
+{
+  "source_pages": 503,
+  "modes": {
+    "fast": {
+      "scored_page_parser_units": 10060,
+      "failed_attempts_including_resolved": 1016,
+      "systems": {
+        "anthropic_opus_5_5_effort_high_parse_with_layout_file": {
+          "pages": 503,
+          "tables": 893,
+          "means": {
+            "grits": 0.9342643260803357,
+            "trm": 0.8741609634201484,
+            "gtrm": 0.9140455181462089,
+            "next_page": 0.9508098767850308,
+            "page_ned": 0.6701092529834334,
+            "bind": 0.6977089167112728,
+            "survival": 0.9110640306392112
+          },
+          "unresolved_errors": 0
+        },
+        "llamaparse_agentic_plus": {
+          "pages": 503,
+          "tables": 893,
+          "means": {
+            "grits": 0.9392451741063116,
+            "trm": 0.8857350816714575,
+            "gtrm": 0.92333837607505,
+            "next_page": 0.9411189535202682,
+            "page_ned": 0.6313006536971724,
+            "bind": 0.6336139767752861,
+            "survival": 0.9036481728451933
+          },
+          "unresolved_errors": 0
+        },
+        "openai_gpt_6_astra_reasoning_low_parse_with_layout_file": {
+          "pages": 503,
+          "tables": 893,
+          "means": {
+            "grits": 0.9349131880712518,
+            "trm": 0.8620984038515824,
+            "gtrm": 0.9090470435921194,
+            "next_page": 0.9356427544096677,
+            "page_ned": 0.66298175597457,
+            "bind": 0.6490067451086649,
+            "survival": 0.8941899004648277
+          },
+          "unresolved_errors": 0
+        },
+        "oi_parser": {
+          "pages": 503,
+          "tables": 893,
+          "means": {
+            "grits": 0.869105450453459,
+            "trm": 0.793013052350746,
+            "gtrm": 0.8405387022845193,
+            "next_page": 0.8552061780077314,
+            "page_ned": 0.6086159205266785,
+            "bind": 0.5910553432296176,
+            "survival": 0.8467529817283364
+          },
+          "unresolved_errors": 0
+        },
+        "google_gemini_3_flash_thinking_high_parse_with_layout_file": {
+          "pages": 503,
+          "tables": 893,
+          "means": {
+            "grits": 0.8955381529856254,
+            "trm": 0.8160952636906027,
+            "gtrm": 0.8661468220601539,
+            "next_page": 0.9187685421451018,
+            "page_ned": 0.6859072534955519,
+            "bind": 0.5928892631837644,
+            "survival": 0.8687986856122935
+          },
+          "unresolved_errors": 0
+        },
+        "datalab_balanced": {
+          "pages": 503,
+          "tables": 893,
+          "means": {
+            "grits": 0.8938941570910394,
+            "trm": 0.8058235838499738,
+            "gtrm": 0.8607365377287394,
+            "next_page": 0.8999036379406227,
+            "page_ned": 0.648212075610404,
+            "bind": 0.5799953911685414,
+            "survival": 0.8763333590963812
+          },
+          "unresolved_errors": 0
+        },
+        "pulse_ultra_2": {
+          "pages": 503,
+          "tables": 893,
+          "means": {
+            "grits": 0.8722040853254809,
+            "trm": 0.7945223413559178,
+            "gtrm": 0.8448571901701392,
+            "next_page": 0.9039166064691602,
+            "page_ned": 0.5994223183302697,
+            "bind": 0.5820607144367976,
+            "survival": 0.8363198841281546
+          },
+          "unresolved_errors": 0
+        },
+        "upstage_dpe_v2": {
+          "pages": 503,
+          "tables": 893,
+          "means": {
+            "grits": 0.8929351498956704,
+            "trm": 0.7931534218093329,
+            "gtrm": 0.8568639838936536,
+            "next_page": 0.8874373780597513,
+            "page_ned": 0.6352037037855113,
+            "bind": 0.6101427537997289,
+            "survival": 0.8514492621363547
+          },
+          "unresolved_errors": 0
+        },
+        "chandra2_vllm": {
+          "pages": 503,
+          "tables": 893,
+          "means": {
+            "grits": 0.881912490283895,
+            "trm": 0.7943680575528025,
+            "gtrm": 0.8502651359874587,
+            "next_page": 0.8740792898350179,
+            "page_ned": 0.6112925178765956,
+            "bind": 0.5646583481668431,
+            "survival": 0.8519512860505779
+          },
+          "unresolved_errors": 0
+        },
+        "glm_5_3_flash_parse_with_layout_file": {
+          "pages": 503,
+          "tables": 893,
+          "means": {
+            "grits": 0.8897706059347652,
+            "trm": 0.8082568749738299,
+            "gtrm": 0.8617157364835846,
+            "next_page": 0.8962764963177304,
+            "page_ned": 0.6448597150863096,
+            "bind": 0.6036557908944556,
+            "survival": 0.8692933530306478
+          },
+          "unresolved_errors": 0
+        },
+        "anyformat_standard": {
+          "pages": 503,
+          "tables": 893,
+          "means": {
+            "grits": 0.8813854708524302,
+            "trm": 0.7465921447233883,
+            "gtrm": 0.8309532811257397,
+            "next_page": 0.8543948778409574,
+            "page_ned": 0.6567089855540685,
+            "bind": 0.5494770389753654,
+            "survival": 0.852917653087994
+          },
+          "unresolved_errors": 0
+        },
+        "databricks_ai_parse": {
+          "pages": 503,
+          "tables": 893,
+          "means": {
+            "grits": 0.8900206370715024,
+            "trm": 0.7785357127830697,
+            "gtrm": 0.8464609381445506,
+            "next_page": 0.8490240958743532,
+            "page_ned": 0.6401116252426434,
+            "bind": 0.5850086099246301,
+            "survival": 0.8745586561182951
+          },
+          "unresolved_errors": 0
+        },
+        "infinity_parser2_pro": {
+          "pages": 503,
+          "tables": 893,
+          "means": {
+            "grits": 0.8954015111705843,
+            "trm": 0.7467203436488968,
+            "gtrm": 0.8342097542643983,
+            "next_page": 0.8976770660328568,
+            "page_ned": 0.6501056142484446,
+            "bind": 0.5521884740152639,
+            "survival": 0.8240613366591014
+          },
+          "unresolved_errors": 0
+        },
+        "kdl_frontier_nano_v2": {
+          "pages": 503,
+          "tables": 893,
+          "means": {
+            "grits": 0.8838873811699736,
+            "trm": 0.7537055572772012,
+            "gtrm": 0.836619563087578,
+            "next_page": 0.8687093100126152,
+            "page_ned": 0.6223961924735587,
+            "bind": 0.6040675446577097,
+            "survival": 0.833988272577546
+          },
+          "unresolved_errors": 0
+        },
+        "azure_di_layout": {
+          "pages": 503,
+          "tables": 893,
+          "means": {
+            "grits": 0.8530943387932948,
+            "trm": 0.7305947523312502,
+            "gtrm": 0.8092806874465961,
+            "next_page": 0.8175033797004961,
+            "page_ned": 0.6731118981149115,
+            "bind": 0.5520174218849999,
+            "survival": 0.8251170263662828
+          },
+          "unresolved_errors": 0
+        },
+        "extend_parse_2": {
+          "pages": 503,
+          "tables": 893,
+          "means": {
+            "grits": 0.8473582940433423,
+            "trm": 0.7440000822018673,
+            "gtrm": 0.805557052748379,
+            "next_page": 0.8359114100046094,
+            "page_ned": 0.6428629188787346,
+            "bind": 0.5749972878167154,
+            "survival": 0.8156714280845787
+          },
+          "unresolved_errors": 0
+        },
+        "dots_ocr_1_5_parse": {
+          "pages": 503,
+          "tables": 893,
+          "means": {
+            "grits": 0.8365921976817607,
+            "trm": 0.7654471519535074,
+            "gtrm": 0.8088733616345336,
+            "next_page": 0.8663516659681046,
+            "page_ned": 0.5974855113940438,
+            "bind": 0.579397019733298,
+            "survival": 0.8118697538928493
+          },
+          "unresolved_errors": 0
+        },
+        "reducto_r1": {
+          "pages": 503,
+          "tables": 893,
+          "means": {
+            "grits": 0.8329885339696608,
+            "trm": 0.7311670986657834,
+            "gtrm": 0.7921642385478195,
+            "next_page": 0.8431797666840064,
+            "page_ned": 0.6358553574339485,
+            "bind": 0.5571497724713484,
+            "survival": 0.8082247837910689
+          },
+          "unresolved_errors": 0
+        },
+        "lightonocr3_1b_vllm": {
+          "pages": 503,
+          "tables": 893,
+          "means": {
+            "grits": 0.8179503298950678,
+            "trm": 0.6104668502274108,
+            "gtrm": 0.7343083758605204,
+            "next_page": 0.8068116039767752,
+            "page_ned": 0.6475738849180954,
+            "bind": 0.4378324553908533,
+            "survival": 0.7306592747464682
+          },
+          "unresolved_errors": 0
+        },
+        "nemotron_parse_3_5_sdk": {
+          "pages": 503,
+          "tables": 893,
+          "means": {
+            "grits": 0.8744103562453105,
+            "trm": 0.7079897553211182,
+            "gtrm": 0.8073853948136036,
+            "next_page": 0.6814722711685536,
+            "page_ned": 0.3695065764022398,
+            "bind": 0.501723185749696,
+            "survival": 0.8409263844060082
+          },
+          "unresolved_errors": 0
+        }
+      }
+    },
+    "teds": {
+      "scored_page_parser_units": 1320,
+      "failed_attempts_including_resolved": 1154,
+      "systems": {
+        "anthropic_opus_5_5_effort_high_parse_with_layout_file": {
+          "pages": 120,
+          "tables": 255,
+          "means": {
+            "teds": 0.8734279010557094,
+            "teds_s": 0.8851629715449146,
+            "teds_canon": 0.9007036239652112,
+            "grits_top": 0.910047505990312
+          },
+          "unresolved_errors": 0
+        },
+        "llamaparse_agentic_plus": {
+          "pages": 120,
+          "tables": 255,
+          "means": {
+            "teds": 0.836807563342619,
+            "teds_s": 0.8616733829639142,
+            "teds_canon": 0.9112914787753248,
+            "grits_top": 0.9227528285516006
+          },
+          "unresolved_errors": 0
+        },
+        "openai_gpt_6_astra_reasoning_low_parse_with_layout_file": {
+          "pages": 120,
+          "tables": 255,
+          "means": {
+            "teds": 0.8518773831317381,
+            "teds_s": 0.8645053045842925,
+            "teds_canon": 0.9004626488471296,
+            "grits_top": 0.9058360747863379
+          },
+          "unresolved_errors": 0
+        },
+        "oi_parser": {
+          "pages": 120,
+          "tables": 255,
+          "means": {
+            "teds": 0.7449216895225074,
+            "teds_s": 0.7610023871819087,
+            "teds_canon": 0.7899899674839215,
+            "grits_top": 0.8074962648875799
+          },
+          "unresolved_errors": 0
+        },
+        "google_gemini_3_flash_thinking_high_parse_with_layout_file": {
+          "pages": 120,
+          "tables": 255,
+          "means": {
+            "teds": 0.8270564183933365,
+            "teds_s": 0.8462918199801133,
+            "teds_canon": 0.8645762735365542,
+            "grits_top": 0.8811595773667421
+          },
+          "unresolved_errors": 0
+        },
+        "datalab_balanced": {
+          "pages": 120,
+          "tables": 255,
+          "means": {
+            "teds": 0.8020613451622142,
+            "teds_s": 0.830722667046209,
+            "teds_canon": 0.8392488575927617,
+            "grits_top": 0.8540330633426348
+          },
+          "unresolved_errors": 0
+        },
+        "pulse_ultra_2": {
+          "pages": 120,
+          "tables": 255,
+          "means": {
+            "teds": 0.7857194891245247,
+            "teds_s": 0.8059577889129621,
+            "teds_canon": 0.8432007228701935,
+            "grits_top": 0.8539877265699164
+          },
+          "unresolved_errors": 0
+        },
+        "upstage_dpe_v2": {
+          "pages": 120,
+          "tables": 255,
+          "means": {
+            "teds": 0.812751269637233,
+            "teds_s": 0.8361566707964834,
+            "teds_canon": 0.8317695312085686,
+            "grits_top": 0.8612333949165671
+          },
+          "unresolved_errors": 0
+        },
+        "chandra2_vllm": {
+          "pages": 120,
+          "tables": 255,
+          "means": {
+            "teds": 0.764099260133511,
+            "teds_s": 0.7886096201047837,
+            "teds_canon": 0.8143068854984612,
+            "grits_top": 0.8394622987733039
+          },
+          "unresolved_errors": 0
+        },
+        "glm_5_3_flash_parse_with_layout_file": {
+          "pages": 120,
+          "tables": 255,
+          "means": {
+            "teds": 0.8114821093659204,
+            "teds_s": 0.8224279484216068,
+            "teds_canon": 0.8364670525482785,
+            "grits_top": 0.8463611445019638
+          },
+          "unresolved_errors": 0
+        },
+        "azure_di_layout": {
+          "pages": 120,
+          "tables": 255,
+          "means": {
+            "teds": 0.7683612429192881,
+            "teds_s": 0.785227279278013,
+            "teds_canon": 0.7953475050948479,
+            "grits_top": 0.8199804579791647
+          },
+          "unresolved_errors": 0
+        }
+      }
+    }
+  }
+}

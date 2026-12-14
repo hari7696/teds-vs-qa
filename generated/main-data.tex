@@ -1,0 +1,245 @@
+\newcommand{\MainPages}{%
+120
+}
+\newcommand{\MainTables}{%
+221
+}
+\newcommand{\MainLargeTables}{%
+27
+}
+\newcommand{\MainQs}{%
+907
+}
+\newcommand{\MainParsers}{%
+11
+}
+\newcommand{\MainMetrics}{%
+11
+}
+\newcommand{\MainOpportunities}{%
+19,954
+}
+\newcommand{\MainReaderCount}{%
+2
+}
+\newcommand{\MainMetricReaders}{%
+T=Terra, C=Claude
+}
+\newcommand{\MainBReps}{%
+2000
+}
+\newcommand{\MainOuter}{%
+250
+}
+\newcommand{\MainInner}{%
+199
+}
+\newcommand{\MainTeds}{%
+Terra: 0/18 equivalent, 13/18 unresolved; Claude: 0/18 equivalent, 16/18 unresolved
+}
+\newcommand{\MainHOne}{%
+Only two families reached 120 pages. The Flash prefix is a matched sensitivity, not a third vote at 120 pages. On this scope at least two reader point estimates are below 15\%, the idea card's negative decision threshold. This is a negative point-count result, not evidence that unresolved gaps are consequential.
+}
+\newcommand{\FlashPages}{%
+26
+}
+\newcommand{\FlashTables}{%
+38
+}
+\newcommand{\FlashQs}{%
+153
+}
+\newcommand{\FlashOpportunities}{%
+1,683
+}
+\newcommand{\FlashTeds}{%
+0/10 equivalent and 10/10 unresolved
+}
+\newcommand{\MainGT}{%
+Terra 3/9; Claude 0/5
+}
+\newcommand{\MainGTEq}{%
+Terra 0/21; Claude 0/21
+}
+\newcommand{\OfflinePages}{%
+503
+}
+\newcommand{\OfflineFast}{%
+10,060
+}
+\newcommand{\OfflineTEDS}{%
+1,320
+}
+\newcommand{\NormText}{%
+On 20 pages, normalized HTML yielded 1,163/1,210 correct versus 1,115/1,210 for native outputs (+4.0 pp, 95\% CI [+0.1, +10.1]).
+}
+\newcommand{\ExternalText}{%
+On 48 pages, Terra answered 53/94 correctly from MinerU, 41/94 from Qwen2.5-VL, and 62/94 from gold. MinerU minus Qwen was +12.8 pp (95\% CI [+2.1, +25.0]).
+}
+\newcommand{\GoldText}{%
+For 50 pages, 583 of 819 operands had at least 6 exactly keyed bindings; 0 showed alternate-number consensus.
+}
+\newcommand{\AuditText}{%
+The author labeled all 100 frozen sample questions: 94 valid, 1 error, 4 ambiguous, and 1 unverifiable or withdrawn. The confirmed-to-worst-case error range was 1--6\% with denominator 100; this did not exceed the strict greater-than-10\% gate.
+}
+\newcommand{\AuditSensitivity}{%
+The confirmed-error and conservative exclusions removed 1 and 3 matched questions, respectively. Neither changed the reported TEDS pair counts for Terra or Claude.
+}
+\newcommand{\JudgeText}{%
+On 30 pages (44 tables), 404 rated units and 36 unmatched zeros covered all 440 planned units.
+}
+\newcommand{\JudgeQs}{%
+175
+}
+\newcommand{\RewriteText}{%
+All eight pointwise intervals were within $\pm2$ pp.
+}
+\newcommand{\MainPairs}{%
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Metric & Sig. & \multicolumn{2}{c}{Equivalent} & \multicolumn{2}{c}{Unresolved} & \multicolumn{2}{c}{Missed/QA sig.} & \multicolumn{2}{c}{Regret (pp)} \\
+ &  & T & C & T & C & T & C & T & C \\
+\midrule
+TEDS & 18 & 0 & 0 & 13 & 16 & 4/9 & 3/5 & 1.0 & 2.5 \\
+TEDS-S & 15 & 0 & 0 & 10 & 13 & 4/9 & 3/5 & 1.0 & 2.5 \\
+GriTS-Con & 23 & 0 & 0 & 17 & 18 & 3/9 & 0/5 & 0.0 & 0.0 \\
+GriTS-Top & 20 & 0 & 0 & 14 & 15 & 3/9 & 0/5 & 0.0 & 0.0 \\
+TRM & 18 & 0 & 0 & 12 & 13 & 3/9 & 0/5 & 0.0 & 0.0 \\
+GTRM & 21 & 0 & 0 & 15 & 16 & 3/9 & 0/5 & 0.0 & 0.0 \\
+Tables v2 & 17 & 0 & 0 & 12 & 15 & 4/9 & 3/5 & 1.0 & 2.5 \\
+Binding & 12 & 0 & 0 & 8 & 11 & 5/9 & 4/5 & 1.0 & 2.5 \\
+Value survival & 22 & 0 & 0 & 16 & 18 & 3/9 & 1/5 & 2.9 & 3.1 \\
+Page NED & 25 & 0 & 0 & 20 & 24 & 4/9 & 4/5 & 3.4 & 4.4 \\
+Canonical TEDS & 22 & 0 & 0 & 16 & 17 & 3/9 & 0/5 & 0.0 & 0.0 \\
+\bottomrule
+\end{tabular}
+}
+\newcommand{\MainReplay}{%
+\begin{tabular}{llrrrrrrrl}
+\toprule
+Set & Reader & Pages & Tables & Qs & Sig. & Eq. & Unres. & Half-w. & Eq. rate CI (\%) \\
+\midrule
+50-page checkpoint & Terra & 50 & 98 & 399 & 20 & 0 & 18 & 6.7 & [0.0, 8.7] \\
+50-page checkpoint & Claude & 50 & 98 & 399 & 20 & 0 & 19 & 9.4 & [0.0, 22.4] \\
+50-page deployment & Sol 6.2 & 50 & 98 & 399 & 20 & 1 & 9 & 6.4 & -- \\
+120-page replay & Terra & 120 & 221 & 907 & 18 & 0 & 13 & 5.1 & [0.0, 5.2] \\
+120-page replay & Claude & 120 & 221 & 907 & 18 & 0 & 16 & 7.0 & [0.0, 4.3] \\
+Matched Flash & Terra & 26 & 38 & 153 & 10 & 0 & 9 & 9.5 & [0.0, 32.1] \\
+Matched Flash & Claude & 26 & 38 & 153 & 10 & 0 & 10 & 11.6 & [0.0, 40.0] \\
+Matched Flash & DeepSeek Flash & 26 & 38 & 153 & 10 & 0 & 10 & 9.2 & [0.0, 5.4] \\
+\bottomrule
+\end{tabular}
+}
+\newcommand{\MainControls}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Reader & Native & Gold & No table & Non-JSON & API fail & Skip \\
+\midrule
+Terra & 8525/9977 & 795/907 & 0/907 & 20 & 0 & 6 \\
+Claude & 8665/9977 & 798/907 & 0/907 & 47 & 0 & 6 \\
+\bottomrule
+\end{tabular}
+}
+\newcommand{\MainFamily}{%
+\begin{tabular}{lllrrrr}
+\toprule
+Scope & Reader & Drop & Pairs & Sig. & Eq. & Unres. \\
+\midrule
+120 pages & Terra & Own & 36 & 13 & 0 & 8 \\
+120 pages & Terra & Both & 28 & 6 & 0 & 4 \\
+120 pages & Claude & Own & 36 & 11 & 0 & 9 \\
+120 pages & Claude & Both & 28 & 6 & 0 & 4 \\
+Flash slice & DeepSeek Flash & Own & 45 & 10 & 0 & 10 \\
+Flash slice & DeepSeek Flash & Both & 28 & 2 & 0 & 2 \\
+Sol slice & Sol 6.2 & Own & 36 & 16 & 0 & 8 \\
+Sol slice & Sol 6.2 & Both & 28 & 8 & 0 & 2 \\
+\bottomrule
+\end{tabular}
+}
+\newcommand{\MainJudge}{%
+\begin{tabular}{lrrl}
+\toprule
+QA reader & Judge & TEDS & Difference (pp) \\
+\midrule
+Terra & 80/99 & 82/99 & -2.0 [-16.7, +2.3] \\
+Claude & 69/93 & 70/93 & -1.1 [-5.0, +0.0] \\
+Sol 6.2 & 68/70 & 69/70 & -1.4 [-11.1, +0.0] \\
+\bottomrule
+\end{tabular}
+}
+\newcommand{\MainRewrites}{%
+\begin{tabular}{llrrrrl}
+\toprule
+Reader & Rewrite & Tables & Pages & Qs & Correct (R/G) & Gap (pp) \\
+\midrule
+Sol 5.6 & Join header rows & 247 & 143 & 1025 & 1012/1012 & +0.0 [-1.1, +0.9] \\
+Sol 5.6 & Blank span positions & 286 & 174 & 1191 & 1172/1172 & +0.0 [-1.0, +1.0] \\
+Sol 5.6 & Repeat span values & 286 & 174 & 1191 & 1170/1171 & -0.1 [-0.7, +0.5] \\
+Sol 5.6 & Pipe Markdown & 300 & 211 & 1240 & 1227/1223 & +0.3 [-0.2, +1.0] \\
+Terra & Join header rows & 247 & 143 & 1025 & 996/1002 & -0.6 [-1.9, +0.8] \\
+Terra & Blank span positions & 286 & 174 & 1191 & 1167/1161 & +0.5 [-0.9, +1.9] \\
+Terra & Repeat span values & 286 & 174 & 1191 & 1165/1165 & +0.0 [-1.3, +1.3] \\
+Terra & Pipe Markdown & 300 & 211 & 1240 & 1209/1205 & +0.3 [-1.1, +1.8] \\
+\bottomrule
+\end{tabular}
+}
+\newcommand{\DecisionDocs}{%
+36
+}
+\newcommand{\DecisionLargestPages}{%
+35
+}
+\newcommand{\DecisionLargestTables}{%
+73
+}
+\newcommand{\DecisionDraws}{%
+4,000
+}
+\newcommand{\DecisionEffDocs}{%
+6.1
+}
+\newcommand{\DecisionTrainRange}{%
+148--220
+}
+\newcommand{\DecisionPicks}{%
+TEDS, Tables v2, and exact binding selected Opus in all 36 folds. GTRM selected LlamaParse Agentic Plus in 35 folds and selected Opus when the largest group was held out. Calibration QA chose LlamaParse in 36 Terra and 35 Claude folds; Pulse Ultra 2 was the exception for Claude, on that same largest group.
+}
+\newcommand{\DecisionRegret}{%
+TEDS's regret relative to document hindsight was 3.3 pp [+1.6, +10.7] for Terra and 5.0 pp [+2.3, +13.4] for Claude (pointwise 95\% intervals). For GTRM it was 2.8 pp [+0.7, +12.2] and 3.7 pp [+0.9, +12.3], respectively.
+}
+\newcommand{\DecisionEqualDocs}{%
+With each document group weighted equally at test time, TEDS, GTRM and calibration QA scored 90.4\%, 95.1\% and 95.1\% for Terra, and 87.4\%, 92.6\% and 92.3\% for Claude.
+}
+\newcommand{\DecisionCaseScores}{%
+TEDS preferred Gemini (0.9929 vs. 0.9905); GTRM preferred Pulse (0.9935 vs. 0.9909). Terra returned 2.15 from both. Claude returned 2.25 from Gemini and 2.15 from Pulse.
+}
+\newcommand{\MainSelection}{%
+\begin{tabular}{lrrlrrl}
+\toprule
+ & \multicolumn{3}{c}{Terra} & \multicolumn{3}{c}{Claude} \\
+Policy & QA & Regret & vs.\ cal.\ QA [95\% CI] & QA & Regret & vs.\ cal.\ QA [95\% CI] \\
+\midrule
+TEDS & 88.8 & 3.3 & -1.0 [-6.8, +8.3] & 88.7 & 5.0 & +1.8 [-8.0, +11.4] \\
+GTRM & 89.2 & 2.8 & -0.6 [-6.1, +7.2] & 90.0 & 3.7 & +3.1 [-8.1, +11.9] \\
+Tables v2 & 88.8 & 3.3 & -1.0 [-5.2, +8.3] & 88.7 & 5.0 & +1.8 [-9.2, +11.2] \\
+Exact binding & 88.8 & 3.3 & -1.0 [-7.4, +8.9] & 88.7 & 5.0 & +1.8 [-8.9, +11.4] \\
+Calibration QA & 89.8 & 2.3 & -- & 86.9 & 6.8 & -- \\
+Published v1 incumbent & 88.8 & 3.3 & -1.0 [-5.1, +9.3] & 88.7 & 5.0 & +1.8 [-6.4, +11.7] \\
+Hindsight & 92.1 & 0.0 & -- & 93.7 & 0.0 & -- \\
+\bottomrule
+\end{tabular}
+}
+\newcommand{\MainOperations}{%
+\begin{tabular}{lrrrrlrrrl}
+\toprule
+ & & \multicolumn{4}{c}{Terra} & \multicolumn{4}{c}{Claude} \\
+Operation & Qs & T & G & $n$ & G $-$ T (pp) [95\% CI] & T & G & $n$ & G $-$ T (pp) [95\% CI] \\
+\midrule
+Sum & 221 & 463 & 470 & 639 & +1.1 [-0.5, +4.2] & 437 & 444 & 624 & +1.1 [-2.6, +5.8] \\
+Absolute difference & 221 & 435 & 437 & 605 & +0.3 [-2.3, +2.8] & 456 & 460 & 643 & +0.6 [-2.2, +6.0] \\
+Larger value & 209 & 435 & 449 & 645 & +2.2 [-1.2, +4.3] & 445 & 456 & 652 & +1.7 [-1.9, +6.5] \\
+Ratio & 208 & 453 & 454 & 615 & +0.2 [-3.5, +2.1] & 428 & 435 & 612 & +1.1 [-2.4, +6.2] \\
+Positive count & 48 & 94 & 94 & 126 & +0.0 [+0.0, +0.0] & 101 & 105 & 134 & +3.0 [+0.0, +5.4] \\
+\bottomrule
+\end{tabular}
+}

@@ -1,0 +1,3284 @@
+{
+  "pages": 50,
+  "tables": 98,
+  "systems": [
+    "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+    "llamaparse_agentic_plus",
+    "openai_gpt_6_astra_reasoning_low_parse_with_layout_file",
+    "oi_parser",
+    "google_gemini_3_flash_thinking_high_parse_with_layout_file",
+    "datalab_balanced",
+    "pulse_ultra_2",
+    "upstage_dpe_v2",
+    "chandra2_vllm",
+    "glm_5_3_flash_parse_with_layout_file",
+    "azure_di_layout"
+  ],
+  "question_counts": {
+    "sum": 98,
+    "difference": 98,
+    "ratio": 91,
+    "larger": 91,
+    "positive": 21
+  },
+  "large_tables": 13,
+  "reader_models": {
+    "terra": [
+      [
+        "gpt-5.6-terra",
+        "gpt-5.6-terra-2026-07-09"
+      ]
+    ],
+    "claude": [
+      [
+        "claude-sonnet-5-5",
+        "claude-sonnet-5-5"
+      ]
+    ],
+    "sol": [
+      [
+        "gpt-6.2-sol",
+        "gpt-6.2-sol-2026-11-17"
+      ]
+    ]
+  },
+  "execution": {
+    "terra": {
+      "decoded": 543,
+      "completion_tokens": 139145,
+      "prompt_tokens": 1723127,
+      "total_tokens": 1862272,
+      "skipped": 4,
+      "format_failure": 3
+    },
+    "claude": {
+      "decoded": 529,
+      "input_tokens": 2331574,
+      "output_tokens": 258234,
+      "skipped": 4,
+      "429:RateLimitReached": 17,
+      "format_failure": 17
+    },
+    "sol": {
+      "decoded": 546,
+      "completion_tokens": 72925,
+      "prompt_tokens": 1723127,
+      "total_tokens": 1796052,
+      "skipped": 4
+    }
+  },
+  "controls": {
+    "terra": {
+      "native_correct": 3620,
+      "native_n": 4389,
+      "gold_correct": 343,
+      "gold_n": 399,
+      "none_correct": 0,
+      "none_n": 399
+    },
+    "claude": {
+      "native_correct": 3666,
+      "native_n": 4389,
+      "gold_correct": 332,
+      "gold_n": 399,
+      "none_correct": 0,
+      "none_n": 399
+    },
+    "sol": {
+      "native_correct": 3942,
+      "native_n": 4389,
+      "gold_correct": 365,
+      "gold_n": 399,
+      "none_correct": 0,
+      "none_n": 399
+    }
+  },
+  "results": {
+    "terra": {
+      "qa_best": "pulse_ultra_2",
+      "metrics": {
+        "teds": {
+          "metric_significant": 20,
+          "qa_significant": 3,
+          "qa_equivalent": 0,
+          "equivalent_significant": 0,
+          "missed": 1,
+          "reversed": 0,
+          "directional": 2,
+          "unresolved": 18,
+          "equivalence_rate": 0.0,
+          "miss_rate": 0.3333333333333333,
+          "equivalence_rate_ci": null,
+          "miss_rate_ci": null,
+          "regret": 0.004591836734693988,
+          "regret_ci": [
+            0.0,
+            0.04951732673267324
+          ],
+          "shortlist_regret": 0.0049319727891156675,
+          "tau": 0.5843065474681431,
+          "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "teds_s": {
+          "metric_significant": 21,
+          "qa_significant": 3,
+          "qa_equivalent": 0,
+          "equivalent_significant": 0,
+          "missed": 1,
+          "reversed": 0,
+          "directional": 2,
+          "unresolved": 19,
+          "equivalence_rate": 0.0,
+          "miss_rate": 0.3333333333333333,
+          "equivalence_rate_ci": null,
+          "miss_rate_ci": null,
+          "regret": 0.004591836734693988,
+          "regret_ci": [
+            0.0,
+            0.05112457538541937
+          ],
+          "shortlist_regret": 0.011611394557823153,
+          "tau": 0.40451991747794525,
+          "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "grits": {
+          "metric_significant": 19,
+          "qa_significant": 3,
+          "qa_equivalent": 0,
+          "equivalent_significant": 0,
+          "missed": 1,
+          "reversed": 0,
+          "directional": 2,
+          "unresolved": 17,
+          "equivalence_rate": 0.0,
+          "miss_rate": 0.3333333333333333,
+          "equivalence_rate_ci": null,
+          "miss_rate_ci": null,
+          "regret": 0.004591836734693988,
+          "regret_ci": [
+            0.0,
+            0.04780451127819542
+          ],
+          "shortlist_regret": 0.002648809523809541,
+          "tau": 0.5843065474681431,
+          "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "grits_top": {
+          "metric_significant": 20,
+          "qa_significant": 3,
+          "qa_equivalent": 0,
+          "equivalent_significant": 0,
+          "missed": 1,
+          "reversed": 0,
+          "directional": 2,
+          "unresolved": 18,
+          "equivalence_rate": 0.0,
+          "miss_rate": 0.3333333333333333,
+          "equivalence_rate_ci": null,
+          "miss_rate_ci": null,
+          "regret": 0.004591836734693988,
+          "regret_ci": [
+            0.0,
+            0.04670839469808534
+          ],
+          "shortlist_regret": 0.004306972789115662,
+          "tau": 0.5393598899705937,
+          "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "trm": {
+          "metric_significant": 15,
+          "qa_significant": 3,
+          "qa_equivalent": 0,
+          "equivalent_significant": 0,
+          "missed": 1,
+          "reversed": 0,
+          "directional": 2,
+          "unresolved": 13,
+          "equivalence_rate": 0.0,
+          "miss_rate": 0.3333333333333333,
+          "equivalence_rate_ci": null,
+          "miss_rate_ci": null,
+          "regret": 0.004591836734693988,
+          "regret_ci": [
+            0.0,
+            0.04780451127819542
+          ],
+          "shortlist_regret": 0.002648809523809533,
+          "tau": 0.6741998624632421,
+          "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "gtrm": {
+          "metric_significant": 17,
+          "qa_significant": 3,
+          "qa_equivalent": 0,
+          "equivalent_significant": 0,
+          "missed": 1,
+          "reversed": 0,
+          "directional": 2,
+          "unresolved": 15,
+          "equivalence_rate": 0.0,
+          "miss_rate": 0.3333333333333333,
+          "equivalence_rate_ci": null,
+          "miss_rate_ci": null,
+          "regret": 0.004591836734693988,
+          "regret_ci": [
+            0.0,
+            0.04692140476934289
+          ],
+          "shortlist_regret": 0.0018409863945578356,
+          "tau": 0.6292532049656925,
+          "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "next_page": {
+          "metric_significant": 15,
+          "qa_significant": 3,
+          "qa_equivalent": 0,
+          "equivalent_significant": 0,
+          "missed": 2,
+          "reversed": 0,
+          "directional": 1,
+          "unresolved": 14,
+          "equivalence_rate": 0.0,
+          "miss_rate": 0.6666666666666666,
+          "equivalence_rate_ci": null,
+          "miss_rate_ci": null,
+          "regret": 0.004591836734693988,
+          "regret_ci": [
+            0.0,
+            0.0560587863463968
+          ],
+          "shortlist_regret": 0.003422619047619067,
+          "tau": 0.6741998624632421,
+          "metric_best": "openai_gpt_6_astra_reasoning_low_parse_with_layout_file"
+        },
+        "bind": {
+          "metric_significant": 8,
+          "qa_significant": 3,
+          "qa_equivalent": 0,
+          "equivalent_significant": 0,
+          "missed": 3,
+          "reversed": 0,
+          "directional": 0,
+          "unresolved": 8,
+          "equivalence_rate": 0.0,
+          "miss_rate": 1.0,
+          "equivalence_rate_ci": null,
+          "miss_rate_ci": null,
+          "regret": 0.004591836734693988,
+          "regret_ci": [
+            0.0,
+            0.05112457538541937
+          ],
+          "shortlist_regret": 0.004141156462585044,
+          "tau": 0.6292532049656925,
+          "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "survival": {
+          "metric_significant": 20,
+          "qa_significant": 3,
+          "qa_equivalent": 0,
+          "equivalent_significant": 0,
+          "missed": 1,
+          "reversed": 0,
+          "directional": 2,
+          "unresolved": 18,
+          "equivalence_rate": 0.0,
+          "miss_rate": 0.3333333333333333,
+          "equivalence_rate_ci": null,
+          "miss_rate_ci": null,
+          "regret": 0.004591836734693988,
+          "regret_ci": [
+            0.0,
+            0.05319411971007716
+          ],
+          "shortlist_regret": 0.0026190476190476393,
+          "tau": 0.6292532049656925,
+          "metric_best": "openai_gpt_6_astra_reasoning_low_parse_with_layout_file"
+        },
+        "page_ned": {
+          "metric_significant": 25,
+          "qa_significant": 3,
+          "qa_equivalent": 0,
+          "equivalent_significant": 0,
+          "missed": 3,
+          "reversed": 0,
+          "directional": 0,
+          "unresolved": 25,
+          "equivalence_rate": 0.0,
+          "miss_rate": 1.0,
+          "equivalence_rate_ci": null,
+          "miss_rate_ci": null,
+          "regret": 0.019387755102040938,
+          "regret_ci": [
+            0.0,
+            0.10417410714285706
+          ],
+          "shortlist_regret": 0.008703231292517044,
+          "tau": 0.3595732599803958,
+          "metric_best": "google_gemini_3_flash_thinking_high_parse_with_layout_file"
+        },
+        "teds_canon": {
+          "metric_significant": 17,
+          "qa_significant": 3,
+          "qa_equivalent": 0,
+          "equivalent_significant": 0,
+          "missed": 1,
+          "reversed": 0,
+          "directional": 2,
+          "unresolved": 15,
+          "equivalence_rate": 0.0,
+          "miss_rate": 0.3333333333333333,
+          "equivalence_rate_ci": null,
+          "miss_rate_ci": null,
+          "regret": 0.004591836734693988,
+          "regret_ci": [
+            0.0,
+            0.04444444444444451
+          ],
+          "shortlist_regret": 0.0018409863945578356,
+          "tau": 0.6292532049656925,
+          "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        }
+      },
+      "qa_means": {
+        "anthropic_opus_5_5_effort_high_parse_with_layout_file": 0.8653061224489795,
+        "llamaparse_agentic_plus": 0.8647959183673469,
+        "openai_gpt_6_astra_reasoning_low_parse_with_layout_file": 0.8653061224489795,
+        "oi_parser": 0.7591836734693879,
+        "google_gemini_3_flash_thinking_high_parse_with_layout_file": 0.8505102040816326,
+        "datalab_balanced": 0.8566326530612244,
+        "pulse_ultra_2": 0.8698979591836735,
+        "upstage_dpe_v2": 0.7903061224489796,
+        "chandra2_vllm": 0.8142857142857143,
+        "glm_5_3_flash_parse_with_layout_file": 0.8214285714285714,
+        "azure_di_layout": 0.8729591836734694
+      },
+      "median_qa_ci_half_width": 0.06726136181870436,
+      "gtrm_minus_teds_equivalence_ci": null
+    },
+    "claude": {
+      "qa_best": "openai_gpt_6_astra_reasoning_low_parse_with_layout_file",
+      "metrics": {
+        "teds": {
+          "metric_significant": 20,
+          "qa_significant": 6,
+          "qa_equivalent": 0,
+          "equivalent_significant": 0,
+          "missed": 5,
+          "reversed": 0,
+          "directional": 1,
+          "unresolved": 19,
+          "equivalence_rate": 0.0,
+          "miss_rate": 0.8333333333333334,
+          "equivalence_rate_ci": null,
+          "miss_rate_ci": null,
+          "regret": 0.022959183673469385,
+          "regret_ci": [
+            0.0,
+            0.08075301670792062
+          ],
+          "shortlist_regret": 0.010646258503401361,
+          "tau": 0.5111111111111111,
+          "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "teds_s": {
+          "metric_significant": 21,
+          "qa_significant": 6,
+          "qa_equivalent": 0,
+          "equivalent_significant": 0,
+          "missed": 5,
+          "reversed": 0,
+          "directional": 1,
+          "unresolved": 20,
+          "equivalence_rate": 0.0,
+          "miss_rate": 0.8333333333333334,
+          "equivalence_rate_ci": null,
+          "miss_rate_ci": null,
+          "regret": 0.022959183673469385,
+          "regret_ci": [
+            0.0,
+            0.08075301670792062
+          ],
+          "shortlist_regret": 0.018690476190476188,
+          "tau": 0.3333333333333333,
+          "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "grits": {
+          "metric_significant": 19,
+          "qa_significant": 6,
+          "qa_equivalent": 0,
+          "equivalent_significant": 0,
+          "missed": 3,
+          "reversed": 0,
+          "directional": 3,
+          "unresolved": 16,
+          "equivalence_rate": 0.0,
+          "miss_rate": 0.5,
+          "equivalence_rate_ci": null,
+          "miss_rate_ci": null,
+          "regret": 0.022959183673469385,
+          "regret_ci": [
+            0.0,
+            0.07831970740103264
+          ],
+          "shortlist_regret": 0.009409013605442173,
+          "tau": 0.4222222222222222,
+          "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "grits_top": {
+          "metric_significant": 20,
+          "qa_significant": 6,
+          "qa_equivalent": 0,
+          "equivalent_significant": 0,
+          "missed": 3,
+          "reversed": 0,
+          "directional": 3,
+          "unresolved": 17,
+          "equivalence_rate": 0.0,
+          "miss_rate": 0.5,
+          "equivalence_rate_ci": null,
+          "miss_rate_ci": null,
+          "regret": 0.022959183673469385,
+          "regret_ci": [
+            0.0,
+            0.07745110072853954
+          ],
+          "shortlist_regret": 0.008643707482993195,
+          "tau": 0.4666666666666666,
+          "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "trm": {
+          "metric_significant": 15,
+          "qa_significant": 6,
+          "qa_equivalent": 0,
+          "equivalent_significant": 0,
+          "missed": 3,
+          "reversed": 0,
+          "directional": 3,
+          "unresolved": 12,
+          "equivalence_rate": 0.0,
+          "miss_rate": 0.5,
+          "equivalence_rate_ci": null,
+          "miss_rate_ci": null,
+          "regret": 0.022959183673469385,
+          "regret_ci": [
+            0.0,
+            0.08235528785982481
+          ],
+          "shortlist_regret": 0.004370748299319729,
+          "tau": 0.6888888888888888,
+          "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "gtrm": {
+          "metric_significant": 17,
+          "qa_significant": 6,
+          "qa_equivalent": 0,
+          "equivalent_significant": 0,
+          "missed": 3,
+          "reversed": 0,
+          "directional": 3,
+          "unresolved": 14,
+          "equivalence_rate": 0.0,
+          "miss_rate": 0.5,
+          "equivalence_rate_ci": null,
+          "miss_rate_ci": null,
+          "regret": 0.022959183673469385,
+          "regret_ci": [
+            0.0,
+            0.08010358876560336
+          ],
+          "shortlist_regret": 0.007899659863945568,
+          "tau": 0.4666666666666666,
+          "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "next_page": {
+          "metric_significant": 15,
+          "qa_significant": 6,
+          "qa_equivalent": 0,
+          "equivalent_significant": 0,
+          "missed": 3,
+          "reversed": 0,
+          "directional": 3,
+          "unresolved": 12,
+          "equivalence_rate": 0.0,
+          "miss_rate": 0.5,
+          "equivalence_rate_ci": null,
+          "miss_rate_ci": null,
+          "regret": 0.0,
+          "regret_ci": [
+            0.0,
+            0.07672658699059545
+          ],
+          "shortlist_regret": 0.008329081632653064,
+          "tau": 0.5555555555555555,
+          "metric_best": "openai_gpt_6_astra_reasoning_low_parse_with_layout_file"
+        },
+        "bind": {
+          "metric_significant": 8,
+          "qa_significant": 6,
+          "qa_equivalent": 0,
+          "equivalent_significant": 0,
+          "missed": 6,
+          "reversed": 0,
+          "directional": 0,
+          "unresolved": 8,
+          "equivalence_rate": 0.0,
+          "miss_rate": 1.0,
+          "equivalence_rate_ci": null,
+          "miss_rate_ci": null,
+          "regret": 0.022959183673469385,
+          "regret_ci": [
+            0.0,
+            0.08046440489432713
+          ],
+          "shortlist_regret": 0.0026700680272108866,
+          "tau": 0.8222222222222221,
+          "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "survival": {
+          "metric_significant": 20,
+          "qa_significant": 6,
+          "qa_equivalent": 0,
+          "equivalent_significant": 0,
+          "missed": 3,
+          "reversed": 0,
+          "directional": 3,
+          "unresolved": 17,
+          "equivalence_rate": 0.0,
+          "miss_rate": 0.5,
+          "equivalence_rate_ci": null,
+          "miss_rate_ci": null,
+          "regret": 0.0,
+          "regret_ci": [
+            0.0,
+            0.06194510703363906
+          ],
+          "shortlist_regret": 0.007283163265306118,
+          "tau": 0.5111111111111111,
+          "metric_best": "openai_gpt_6_astra_reasoning_low_parse_with_layout_file"
+        },
+        "page_ned": {
+          "metric_significant": 25,
+          "qa_significant": 6,
+          "qa_equivalent": 0,
+          "equivalent_significant": 0,
+          "missed": 3,
+          "reversed": 1,
+          "directional": 2,
+          "unresolved": 22,
+          "equivalence_rate": 0.0,
+          "miss_rate": 0.5,
+          "equivalence_rate_ci": null,
+          "miss_rate_ci": null,
+          "regret": 0.06377551020408168,
+          "regret_ci": [
+            0.0,
+            0.2026400468994268
+          ],
+          "shortlist_regret": 0.025744047619047618,
+          "tau": 0.19999999999999998,
+          "metric_best": "google_gemini_3_flash_thinking_high_parse_with_layout_file"
+        },
+        "teds_canon": {
+          "metric_significant": 17,
+          "qa_significant": 6,
+          "qa_equivalent": 0,
+          "equivalent_significant": 0,
+          "missed": 3,
+          "reversed": 0,
+          "directional": 3,
+          "unresolved": 14,
+          "equivalence_rate": 0.0,
+          "miss_rate": 0.5,
+          "equivalence_rate_ci": null,
+          "miss_rate_ci": null,
+          "regret": 0.022959183673469385,
+          "regret_ci": [
+            0.0,
+            0.08046440489432713
+          ],
+          "shortlist_regret": 0.007899659863945568,
+          "tau": 0.4666666666666666,
+          "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        }
+      },
+      "qa_means": {
+        "anthropic_opus_5_5_effort_high_parse_with_layout_file": 0.8642857142857142,
+        "llamaparse_agentic_plus": 0.8770408163265305,
+        "openai_gpt_6_astra_reasoning_low_parse_with_layout_file": 0.8872448979591836,
+        "oi_parser": 0.8030612244897958,
+        "google_gemini_3_flash_thinking_high_parse_with_layout_file": 0.8234693877551019,
+        "datalab_balanced": 0.7821428571428573,
+        "pulse_ultra_2": 0.8596938775510204,
+        "upstage_dpe_v2": 0.8127551020408164,
+        "chandra2_vllm": 0.8392857142857143,
+        "glm_5_3_flash_parse_with_layout_file": 0.8489795918367345,
+        "azure_di_layout": 0.8795918367346938
+      },
+      "median_qa_ci_half_width": 0.0935448341690319,
+      "gtrm_minus_teds_equivalence_ci": null
+    },
+    "sol": {
+      "qa_best": "glm_5_3_flash_parse_with_layout_file",
+      "metrics": {
+        "teds": {
+          "metric_significant": 20,
+          "qa_significant": 14,
+          "qa_equivalent": 1,
+          "equivalent_significant": 1,
+          "missed": 4,
+          "reversed": 0,
+          "directional": 10,
+          "unresolved": 9,
+          "equivalence_rate": 0.05,
+          "miss_rate": 0.2857142857142857,
+          "equivalence_rate_ci": null,
+          "miss_rate_ci": null,
+          "regret": 0.022448979591836782,
+          "regret_ci": [
+            0.0,
+            0.1460059139784946
+          ],
+          "shortlist_regret": 0.009868197278911568,
+          "tau": 0.4222222222222222,
+          "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "teds_s": {
+          "metric_significant": 21,
+          "qa_significant": 14,
+          "qa_equivalent": 1,
+          "equivalent_significant": 1,
+          "missed": 4,
+          "reversed": 0,
+          "directional": 10,
+          "unresolved": 10,
+          "equivalence_rate": 0.047619047619047616,
+          "miss_rate": 0.2857142857142857,
+          "equivalence_rate_ci": null,
+          "miss_rate_ci": null,
+          "regret": 0.022448979591836782,
+          "regret_ci": [
+            0.0,
+            0.1460059139784946
+          ],
+          "shortlist_regret": 0.011360544217687086,
+          "tau": 0.3333333333333333,
+          "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "grits": {
+          "metric_significant": 19,
+          "qa_significant": 14,
+          "qa_equivalent": 1,
+          "equivalent_significant": 1,
+          "missed": 6,
+          "reversed": 0,
+          "directional": 8,
+          "unresolved": 10,
+          "equivalence_rate": 0.05263157894736842,
+          "miss_rate": 0.42857142857142855,
+          "equivalence_rate_ci": null,
+          "miss_rate_ci": null,
+          "regret": 0.022448979591836782,
+          "regret_ci": [
+            0.0,
+            0.1489795918367346
+          ],
+          "shortlist_regret": 0.012827380952380967,
+          "tau": 0.3333333333333333,
+          "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "grits_top": {
+          "metric_significant": 20,
+          "qa_significant": 14,
+          "qa_equivalent": 1,
+          "equivalent_significant": 1,
+          "missed": 6,
+          "reversed": 0,
+          "directional": 8,
+          "unresolved": 11,
+          "equivalence_rate": 0.05,
+          "miss_rate": 0.42857142857142855,
+          "equivalence_rate_ci": null,
+          "miss_rate_ci": null,
+          "regret": 0.022448979591836782,
+          "regret_ci": [
+            0.0,
+            0.1489795918367346
+          ],
+          "shortlist_regret": 0.013375850340136069,
+          "tau": 0.28888888888888886,
+          "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "trm": {
+          "metric_significant": 15,
+          "qa_significant": 14,
+          "qa_equivalent": 1,
+          "equivalent_significant": 0,
+          "missed": 8,
+          "reversed": 0,
+          "directional": 6,
+          "unresolved": 9,
+          "equivalence_rate": 0.0,
+          "miss_rate": 0.5714285714285714,
+          "equivalence_rate_ci": null,
+          "miss_rate_ci": null,
+          "regret": 0.022448979591836782,
+          "regret_ci": [
+            0.0,
+            0.1449861892078522
+          ],
+          "shortlist_regret": 0.013078231292517017,
+          "tau": 0.3333333333333333,
+          "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "gtrm": {
+          "metric_significant": 17,
+          "qa_significant": 14,
+          "qa_equivalent": 1,
+          "equivalent_significant": 0,
+          "missed": 6,
+          "reversed": 0,
+          "directional": 8,
+          "unresolved": 9,
+          "equivalence_rate": 0.0,
+          "miss_rate": 0.42857142857142855,
+          "equivalence_rate_ci": null,
+          "miss_rate_ci": null,
+          "regret": 0.022448979591836782,
+          "regret_ci": [
+            0.0,
+            0.14851198979591826
+          ],
+          "shortlist_regret": 0.014102891156462594,
+          "tau": 0.28888888888888886,
+          "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "next_page": {
+          "metric_significant": 15,
+          "qa_significant": 14,
+          "qa_equivalent": 1,
+          "equivalent_significant": 0,
+          "missed": 5,
+          "reversed": 0,
+          "directional": 9,
+          "unresolved": 6,
+          "equivalence_rate": 0.0,
+          "miss_rate": 0.35714285714285715,
+          "equivalence_rate_ci": null,
+          "miss_rate_ci": null,
+          "regret": 0.018367346938775397,
+          "regret_ci": [
+            0.0,
+            0.13467422548706473
+          ],
+          "shortlist_regret": 0.007193877551020397,
+          "tau": 0.6444444444444444,
+          "metric_best": "openai_gpt_6_astra_reasoning_low_parse_with_layout_file"
+        },
+        "bind": {
+          "metric_significant": 8,
+          "qa_significant": 14,
+          "qa_equivalent": 1,
+          "equivalent_significant": 0,
+          "missed": 12,
+          "reversed": 0,
+          "directional": 2,
+          "unresolved": 6,
+          "equivalence_rate": 0.0,
+          "miss_rate": 0.8571428571428571,
+          "equivalence_rate_ci": null,
+          "miss_rate_ci": null,
+          "regret": 0.022448979591836782,
+          "regret_ci": [
+            0.0,
+            0.14456444727041498
+          ],
+          "shortlist_regret": 0.012210884353741496,
+          "tau": 0.37777777777777777,
+          "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "survival": {
+          "metric_significant": 20,
+          "qa_significant": 14,
+          "qa_equivalent": 1,
+          "equivalent_significant": 0,
+          "missed": 5,
+          "reversed": 0,
+          "directional": 9,
+          "unresolved": 11,
+          "equivalence_rate": 0.0,
+          "miss_rate": 0.35714285714285715,
+          "equivalence_rate_ci": null,
+          "miss_rate_ci": null,
+          "regret": 0.018367346938775397,
+          "regret_ci": [
+            0.0,
+            0.1377948717948717
+          ],
+          "shortlist_regret": 0.011573129251700674,
+          "tau": 0.4222222222222222,
+          "metric_best": "openai_gpt_6_astra_reasoning_low_parse_with_layout_file"
+        },
+        "page_ned": {
+          "metric_significant": 25,
+          "qa_significant": 14,
+          "qa_equivalent": 1,
+          "equivalent_significant": 1,
+          "missed": 3,
+          "reversed": 0,
+          "directional": 11,
+          "unresolved": 13,
+          "equivalence_rate": 0.04,
+          "miss_rate": 0.21428571428571427,
+          "equivalence_rate_ci": null,
+          "miss_rate_ci": null,
+          "regret": 0.0020408163265306367,
+          "regret_ci": [
+            0.0,
+            0.08445722713864287
+          ],
+          "shortlist_regret": 0.006955782312925183,
+          "tau": 0.5555555555555555,
+          "metric_best": "google_gemini_3_flash_thinking_high_parse_with_layout_file"
+        },
+        "teds_canon": {
+          "metric_significant": 17,
+          "qa_significant": 14,
+          "qa_equivalent": 1,
+          "equivalent_significant": 0,
+          "missed": 7,
+          "reversed": 0,
+          "directional": 7,
+          "unresolved": 10,
+          "equivalence_rate": 0.0,
+          "miss_rate": 0.5,
+          "equivalence_rate_ci": null,
+          "miss_rate_ci": null,
+          "regret": 0.022448979591836782,
+          "regret_ci": [
+            0.0,
+            0.14629314516129002
+          ],
+          "shortlist_regret": 0.014102891156462594,
+          "tau": 0.28888888888888886,
+          "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        }
+      },
+      "qa_means": {
+        "anthropic_opus_5_5_effort_high_parse_with_layout_file": 0.9239795918367346,
+        "llamaparse_agentic_plus": 0.9112244897959183,
+        "openai_gpt_6_astra_reasoning_low_parse_with_layout_file": 0.928061224489796,
+        "oi_parser": 0.7913265306122449,
+        "google_gemini_3_flash_thinking_high_parse_with_layout_file": 0.9443877551020408,
+        "datalab_balanced": 0.9132653061224489,
+        "pulse_ultra_2": 0.9137755102040817,
+        "upstage_dpe_v2": 0.8913265306122449,
+        "chandra2_vllm": 0.8423469387755101,
+        "glm_5_3_flash_parse_with_layout_file": 0.9464285714285714,
+        "azure_di_layout": 0.9770408163265306
+      },
+      "median_qa_ci_half_width": 0.06447540037931587,
+      "gtrm_minus_teds_equivalence_ci": null
+    }
+  },
+  "metrics": {
+    "teds": {
+      "anthropic_opus_5_5_effort_high_parse_with_layout_file": 0.9055287031979784,
+      "llamaparse_agentic_plus": 0.8532526481575596,
+      "openai_gpt_6_astra_reasoning_low_parse_with_layout_file": 0.8704679874398414,
+      "oi_parser": 0.7028840454584374,
+      "google_gemini_3_flash_thinking_high_parse_with_layout_file": 0.860705772614836,
+      "datalab_balanced": 0.8221277731477155,
+      "pulse_ultra_2": 0.8367183116740993,
+      "upstage_dpe_v2": 0.8301033394264568,
+      "chandra2_vllm": 0.7758064863303697,
+      "glm_5_3_flash_parse_with_layout_file": 0.7877034804313393,
+      "azure_di_layout": 0.8565410995569053
+    },
+    "teds_s": {
+      "anthropic_opus_5_5_effort_high_parse_with_layout_file": 0.9164179555036033,
+      "llamaparse_agentic_plus": 0.8744721731611476,
+      "openai_gpt_6_astra_reasoning_low_parse_with_layout_file": 0.8835664099194135,
+      "oi_parser": 0.7159383212334974,
+      "google_gemini_3_flash_thinking_high_parse_with_layout_file": 0.8838538217697979,
+      "datalab_balanced": 0.8534145320194524,
+      "pulse_ultra_2": 0.8601749403757979,
+      "upstage_dpe_v2": 0.8745223328411049,
+      "chandra2_vllm": 0.8040072226206953,
+      "glm_5_3_flash_parse_with_layout_file": 0.7956864633774136,
+      "azure_di_layout": 0.8796061262288069
+    },
+    "grits": {
+      "anthropic_opus_5_5_effort_high_parse_with_layout_file": 0.9417140600154078,
+      "llamaparse_agentic_plus": 0.9336534698850816,
+      "openai_gpt_6_astra_reasoning_low_parse_with_layout_file": 0.933551007152857,
+      "oi_parser": 0.7563128702270056,
+      "google_gemini_3_flash_thinking_high_parse_with_layout_file": 0.9140694749971148,
+      "datalab_balanced": 0.8778820055499091,
+      "pulse_ultra_2": 0.9130820667892272,
+      "upstage_dpe_v2": 0.8697654688805466,
+      "chandra2_vllm": 0.8517740534551035,
+      "glm_5_3_flash_parse_with_layout_file": 0.8327924400251533,
+      "azure_di_layout": 0.9010539728525822
+    },
+    "grits_top": {
+      "anthropic_opus_5_5_effort_high_parse_with_layout_file": 0.9406849493262066,
+      "llamaparse_agentic_plus": 0.9369355157181649,
+      "openai_gpt_6_astra_reasoning_low_parse_with_layout_file": 0.9253004860238669,
+      "oi_parser": 0.7611834400356772,
+      "google_gemini_3_flash_thinking_high_parse_with_layout_file": 0.9170116054407624,
+      "datalab_balanced": 0.8766580956312064,
+      "pulse_ultra_2": 0.9135378595117559,
+      "upstage_dpe_v2": 0.8949233640359083,
+      "chandra2_vllm": 0.8568413835747055,
+      "glm_5_3_flash_parse_with_layout_file": 0.8254112622481177,
+      "azure_di_layout": 0.9131925478591817
+    },
+    "trm": {
+      "anthropic_opus_5_5_effort_high_parse_with_layout_file": 0.9018713449785879,
+      "llamaparse_agentic_plus": 0.8872259323885104,
+      "openai_gpt_6_astra_reasoning_low_parse_with_layout_file": 0.8806803517405926,
+      "oi_parser": 0.7050111709347576,
+      "google_gemini_3_flash_thinking_high_parse_with_layout_file": 0.8101121338689803,
+      "datalab_balanced": 0.7809096349934858,
+      "pulse_ultra_2": 0.8614753831697541,
+      "upstage_dpe_v2": 0.7770240011485531,
+      "chandra2_vllm": 0.7852337556439495,
+      "glm_5_3_flash_parse_with_layout_file": 0.7886178767824849,
+      "azure_di_layout": 0.8156973556358528
+    },
+    "gtrm": {
+      "anthropic_opus_5_5_effort_high_parse_with_layout_file": 0.9292628053659319,
+      "llamaparse_agentic_plus": 0.9169761227967939,
+      "openai_gpt_6_astra_reasoning_low_parse_with_layout_file": 0.9143597009619511,
+      "oi_parser": 0.7314847389577834,
+      "google_gemini_3_flash_thinking_high_parse_with_layout_file": 0.8742398097470822,
+      "datalab_balanced": 0.8459894739266182,
+      "pulse_ultra_2": 0.8940281738010868,
+      "upstage_dpe_v2": 0.8367824445386395,
+      "chandra2_vllm": 0.8246414955271484,
+      "glm_5_3_flash_parse_with_layout_file": 0.8211097018094969,
+      "azure_di_layout": 0.8681652167525012
+    },
+    "next_page": {
+      "anthropic_opus_5_5_effort_high_parse_with_layout_file": 0.9384107765680524,
+      "llamaparse_agentic_plus": 0.8923407804408753,
+      "openai_gpt_6_astra_reasoning_low_parse_with_layout_file": 0.9514396035162581,
+      "oi_parser": 0.763271755322911,
+      "google_gemini_3_flash_thinking_high_parse_with_layout_file": 0.9090035932632751,
+      "datalab_balanced": 0.8533740175566753,
+      "pulse_ultra_2": 0.9019170683123633,
+      "upstage_dpe_v2": 0.8502181814286492,
+      "chandra2_vllm": 0.8102480490893209,
+      "glm_5_3_flash_parse_with_layout_file": 0.8903152213555857,
+      "azure_di_layout": 0.8372921341217207
+    },
+    "bind": {
+      "anthropic_opus_5_5_effort_high_parse_with_layout_file": 0.8229801002330648,
+      "llamaparse_agentic_plus": 0.7095471673023306,
+      "openai_gpt_6_astra_reasoning_low_parse_with_layout_file": 0.7554423427750628,
+      "oi_parser": 0.6006010334483014,
+      "google_gemini_3_flash_thinking_high_parse_with_layout_file": 0.6736509522223808,
+      "datalab_balanced": 0.6347421655079979,
+      "pulse_ultra_2": 0.6967841364306759,
+      "upstage_dpe_v2": 0.6508323439266662,
+      "chandra2_vllm": 0.6703934238925937,
+      "glm_5_3_flash_parse_with_layout_file": 0.6769314868804664,
+      "azure_di_layout": 0.6826544769298127
+    },
+    "survival": {
+      "anthropic_opus_5_5_effort_high_parse_with_layout_file": 0.9354448184404294,
+      "llamaparse_agentic_plus": 0.928420327728727,
+      "openai_gpt_6_astra_reasoning_low_parse_with_layout_file": 0.9429409386579697,
+      "oi_parser": 0.7486689059944874,
+      "google_gemini_3_flash_thinking_high_parse_with_layout_file": 0.9082561268059062,
+      "datalab_balanced": 0.8829980768936379,
+      "pulse_ultra_2": 0.8981565750415049,
+      "upstage_dpe_v2": 0.8372488036722995,
+      "chandra2_vllm": 0.8370070450057515,
+      "glm_5_3_flash_parse_with_layout_file": 0.8367623806453593,
+      "azure_di_layout": 0.8789030562731458
+    },
+    "page_ned": {
+      "anthropic_opus_5_5_effort_high_parse_with_layout_file": 0.6903523122773473,
+      "llamaparse_agentic_plus": 0.6379419337911485,
+      "openai_gpt_6_astra_reasoning_low_parse_with_layout_file": 0.6783201863039124,
+      "oi_parser": 0.549829059545449,
+      "google_gemini_3_flash_thinking_high_parse_with_layout_file": 0.7308100479200601,
+      "datalab_balanced": 0.6568035607920736,
+      "pulse_ultra_2": 0.6034662807102195,
+      "upstage_dpe_v2": 0.6361152484388611,
+      "chandra2_vllm": 0.5972329432768566,
+      "glm_5_3_flash_parse_with_layout_file": 0.6322217049888684,
+      "azure_di_layout": 0.7057119871437932
+    },
+    "teds_canon": {
+      "anthropic_opus_5_5_effort_high_parse_with_layout_file": 0.932159493778041,
+      "llamaparse_agentic_plus": 0.9290035822292371,
+      "openai_gpt_6_astra_reasoning_low_parse_with_layout_file": 0.9276017151010396,
+      "oi_parser": 0.7420732650228449,
+      "google_gemini_3_flash_thinking_high_parse_with_layout_file": 0.8937982428251805,
+      "datalab_balanced": 0.8702638031800367,
+      "pulse_ultra_2": 0.9058615832362841,
+      "upstage_dpe_v2": 0.8561563919870684,
+      "chandra2_vllm": 0.8394159643641057,
+      "glm_5_3_flash_parse_with_layout_file": 0.8221199574348929,
+      "azure_di_layout": 0.8884062185537936
+    }
+  },
+  "mechanism": {
+    "terra": {
+      "qa_nonties": 641,
+      "within": {
+        "teds": {
+          "decisive": 549,
+          "agrees": 391
+        },
+        "teds_s": {
+          "decisive": 528,
+          "agrees": 367
+        },
+        "grits": {
+          "decisive": 417,
+          "agrees": 313
+        },
+        "grits_top": {
+          "decisive": 393,
+          "agrees": 304
+        },
+        "trm": {
+          "decisive": 367,
+          "agrees": 289
+        },
+        "gtrm": {
+          "decisive": 419,
+          "agrees": 316
+        },
+        "next_page": {
+          "decisive": 370,
+          "agrees": 284
+        },
+        "bind": {
+          "decisive": 318,
+          "agrees": 230
+        },
+        "survival": {
+          "decisive": 336,
+          "agrees": 277
+        },
+        "page_ned": {
+          "decisive": 638,
+          "agrees": 401
+        },
+        "teds_canon": {
+          "decisive": 416,
+          "agrees": 316
+        }
+      },
+      "teds_bins": [
+        {
+          "lo": 0,
+          "hi": 0.01,
+          "eligible": 1216,
+          "decisive": 80,
+          "agrees": 40
+        },
+        {
+          "lo": 0.01,
+          "hi": 0.02,
+          "eligible": 288,
+          "decisive": 32,
+          "agrees": 19
+        },
+        {
+          "lo": 0.02,
+          "hi": 0.05,
+          "eligible": 542,
+          "decisive": 45,
+          "agrees": 23
+        },
+        {
+          "lo": 0.05,
+          "hi": 0.1,
+          "eligible": 721,
+          "decisive": 41,
+          "agrees": 27
+        },
+        {
+          "lo": 0.1,
+          "hi": 0.201,
+          "eligible": 250,
+          "decisive": 25,
+          "agrees": 6
+        }
+      ],
+      "split_half_n": 367,
+      "split_half_agree": 0.997275204359673,
+      "perfect_unit_offset": [
+        {
+          "n": 80,
+          "offset": 0.10572233971618288
+        },
+        {
+          "n": 80,
+          "offset": 0.13958163487669206
+        },
+        {
+          "n": 82,
+          "offset": 0.1322188494160203
+        },
+        {
+          "n": 72,
+          "offset": 0.20904931115329486
+        },
+        {
+          "n": 78,
+          "offset": 0.15088298086885327
+        },
+        {
+          "n": 79,
+          "offset": 0.17589136531684332
+        },
+        {
+          "n": 83,
+          "offset": 0.16940122335781255
+        },
+        {
+          "n": 74,
+          "offset": 0.1425077810623781
+        },
+        {
+          "n": 78,
+          "offset": 0.182141297686837
+        },
+        {
+          "n": 76,
+          "offset": 0.21099158607994792
+        }
+      ]
+    },
+    "claude": {
+      "qa_nonties": 600,
+      "within": {
+        "teds": {
+          "decisive": 503,
+          "agrees": 356
+        },
+        "teds_s": {
+          "decisive": 502,
+          "agrees": 315
+        },
+        "grits": {
+          "decisive": 299,
+          "agrees": 215
+        },
+        "grits_top": {
+          "decisive": 299,
+          "agrees": 214
+        },
+        "trm": {
+          "decisive": 232,
+          "agrees": 176
+        },
+        "gtrm": {
+          "decisive": 299,
+          "agrees": 217
+        },
+        "next_page": {
+          "decisive": 327,
+          "agrees": 186
+        },
+        "bind": {
+          "decisive": 227,
+          "agrees": 135
+        },
+        "survival": {
+          "decisive": 197,
+          "agrees": 161
+        },
+        "page_ned": {
+          "decisive": 596,
+          "agrees": 345
+        },
+        "teds_canon": {
+          "decisive": 318,
+          "agrees": 204
+        }
+      },
+      "teds_bins": [
+        {
+          "lo": 0,
+          "hi": 0.01,
+          "eligible": 1216,
+          "decisive": 50,
+          "agrees": 31
+        },
+        {
+          "lo": 0.01,
+          "hi": 0.02,
+          "eligible": 288,
+          "decisive": 24,
+          "agrees": 8
+        },
+        {
+          "lo": 0.02,
+          "hi": 0.05,
+          "eligible": 542,
+          "decisive": 91,
+          "agrees": 62
+        },
+        {
+          "lo": 0.05,
+          "hi": 0.1,
+          "eligible": 721,
+          "decisive": 74,
+          "agrees": 53
+        },
+        {
+          "lo": 0.1,
+          "hi": 0.201,
+          "eligible": 250,
+          "decisive": 24,
+          "agrees": 21
+        }
+      ],
+      "split_half_n": 460,
+      "split_half_agree": 1.0,
+      "perfect_unit_offset": [
+        {
+          "n": 81,
+          "offset": 0.09732558667603484
+        },
+        {
+          "n": 83,
+          "offset": 0.1390228948309626
+        },
+        {
+          "n": 84,
+          "offset": 0.1315849512988041
+        },
+        {
+          "n": 75,
+          "offset": 0.20313211659961697
+        },
+        {
+          "n": 77,
+          "offset": 0.11584330746236293
+        },
+        {
+          "n": 74,
+          "offset": 0.19114553466619894
+        },
+        {
+          "n": 83,
+          "offset": 0.16295329078572332
+        },
+        {
+          "n": 79,
+          "offset": 0.1599909057197047
+        },
+        {
+          "n": 78,
+          "offset": 0.18179512084699723
+        },
+        {
+          "n": 80,
+          "offset": 0.20066836963275586
+        }
+      ]
+    },
+    "sol": {
+      "qa_nonties": 413,
+      "within": {
+        "teds": {
+          "decisive": 374,
+          "agrees": 337
+        },
+        "teds_s": {
+          "decisive": 374,
+          "agrees": 286
+        },
+        "grits": {
+          "decisive": 269,
+          "agrees": 268
+        },
+        "grits_top": {
+          "decisive": 285,
+          "agrees": 275
+        },
+        "trm": {
+          "decisive": 253,
+          "agrees": 248
+        },
+        "gtrm": {
+          "decisive": 269,
+          "agrees": 267
+        },
+        "next_page": {
+          "decisive": 295,
+          "agrees": 279
+        },
+        "bind": {
+          "decisive": 204,
+          "agrees": 194
+        },
+        "survival": {
+          "decisive": 267,
+          "agrees": 266
+        },
+        "page_ned": {
+          "decisive": 407,
+          "agrees": 358
+        },
+        "teds_canon": {
+          "decisive": 286,
+          "agrees": 279
+        }
+      },
+      "teds_bins": [
+        {
+          "lo": 0,
+          "hi": 0.01,
+          "eligible": 1216,
+          "decisive": 10,
+          "agrees": 5
+        },
+        {
+          "lo": 0.01,
+          "hi": 0.02,
+          "eligible": 288,
+          "decisive": 3,
+          "agrees": 0
+        },
+        {
+          "lo": 0.02,
+          "hi": 0.05,
+          "eligible": 542,
+          "decisive": 56,
+          "agrees": 38
+        },
+        {
+          "lo": 0.05,
+          "hi": 0.1,
+          "eligible": 721,
+          "decisive": 33,
+          "agrees": 25
+        },
+        {
+          "lo": 0.1,
+          "hi": 0.201,
+          "eligible": 250,
+          "decisive": 7,
+          "agrees": 6
+        }
+      ],
+      "split_half_n": 304,
+      "split_half_agree": 1.0,
+      "perfect_unit_offset": [
+        {
+          "n": 89,
+          "offset": 0.09874564936229673
+        },
+        {
+          "n": 87,
+          "offset": 0.13016903816509354
+        },
+        {
+          "n": 89,
+          "offset": 0.13310827894128988
+        },
+        {
+          "n": 76,
+          "offset": 0.2051398102257723
+        },
+        {
+          "n": 90,
+          "offset": 0.14713833600526166
+        },
+        {
+          "n": 87,
+          "offset": 0.17752313166981773
+        },
+        {
+          "n": 88,
+          "offset": 0.16120097634143413
+        },
+        {
+          "n": 82,
+          "offset": 0.1537888907366805
+        },
+        {
+          "n": 81,
+          "offset": 0.17928328712223596
+        },
+        {
+          "n": 92,
+          "offset": 0.18809846649705184
+        }
+      ]
+    }
+  },
+  "matched_page_coverage": [
+    {
+      "page": "table/SERFF_CA_random_pages 1_page41",
+      "eligible_tables": 2,
+      "measured_tables": 2
+    },
+    {
+      "page": "table/SERFF_TX_random_pages 1_page1029",
+      "eligible_tables": 1,
+      "measured_tables": 1
+    },
+    {
+      "page": "table/CINF.2006.page_93.pdf_140594_page1",
+      "eligible_tables": 1,
+      "measured_tables": 1
+    },
+    {
+      "page": "table/1948bb0c-01f1-aa67-a1bd-4d54323f4f0d_page2",
+      "eligible_tables": 1,
+      "measured_tables": 1
+    },
+    {
+      "page": "table/SERFF_CA_random_pages 1_page1498",
+      "eligible_tables": 2,
+      "measured_tables": 2
+    },
+    {
+      "page": "table/SERFF_CA_random_pages 1_page2475",
+      "eligible_tables": 2,
+      "measured_tables": 2
+    },
+    {
+      "page": "table/FBLB-134215544_page154",
+      "eligible_tables": 1,
+      "measured_tables": 1
+    },
+    {
+      "page": "table/SERFF_TX_random_pages 1_page1293",
+      "eligible_tables": 1,
+      "measured_tables": 1
+    },
+    {
+      "page": "table/UNM.2007.page_51.pdf_45297_page1",
+      "eligible_tables": 1,
+      "measured_tables": 1
+    },
+    {
+      "page": "table/SERFF_TX_random_pages 1_page384",
+      "eligible_tables": 6,
+      "measured_tables": 6
+    },
+    {
+      "page": "table/SERFF_CA_random_pages 1_page168",
+      "eligible_tables": 1,
+      "measured_tables": 1
+    },
+    {
+      "page": "table/SERFF_CA_random_pages 1_page2248",
+      "eligible_tables": 2,
+      "measured_tables": 2
+    },
+    {
+      "page": "table/Goldman Sachs 10-k_page85",
+      "eligible_tables": 1,
+      "measured_tables": 1
+    },
+    {
+      "page": "table/SERFF_Interstate_random_pages 1_page205",
+      "eligible_tables": 1,
+      "measured_tables": 1
+    },
+    {
+      "page": "table/1653739079_page37",
+      "eligible_tables": 1,
+      "measured_tables": 1
+    },
+    {
+      "page": "table/SERFF_CA_random_pages 1_page965",
+      "eligible_tables": 1,
+      "measured_tables": 1
+    },
+    {
+      "page": "table/BRWS-134565917_page1100",
+      "eligible_tables": 1,
+      "measured_tables": 1
+    },
+    {
+      "page": "table/SERFF_TX_random_pages 1_page503",
+      "eligible_tables": 2,
+      "measured_tables": 2
+    },
+    {
+      "page": "table/SERFF_Interstate_random_pages 1_page50",
+      "eligible_tables": 1,
+      "measured_tables": 1
+    },
+    {
+      "page": "table/SERFF_CA_random_pages 1_page1551",
+      "eligible_tables": 1,
+      "measured_tables": 1
+    },
+    {
+      "page": "table/SERFF_Interstate_random_pages 1_page222",
+      "eligible_tables": 1,
+      "measured_tables": 1
+    },
+    {
+      "page": "table/Home Depot 10-k unrestricted_page31",
+      "eligible_tables": 1,
+      "measured_tables": 1
+    },
+    {
+      "page": "table/USPS 10-k_page36",
+      "eligible_tables": 1,
+      "measured_tables": 1
+    },
+    {
+      "page": "table/SERFF_TX_random_pages 1_page889",
+      "eligible_tables": 3,
+      "measured_tables": 3
+    },
+    {
+      "page": "table/SERFF_CA_random_pages 1_page2402",
+      "eligible_tables": 1,
+      "measured_tables": 1
+    },
+    {
+      "page": "table/JNPR.2011.page_82.pdf_110673_page1",
+      "eligible_tables": 1,
+      "measured_tables": 1
+    },
+    {
+      "page": "table/SERFF_CA_random_pages 1_page106",
+      "eligible_tables": 3,
+      "measured_tables": 3
+    },
+    {
+      "page": "table/TEDS Paper_page2",
+      "eligible_tables": 1,
+      "measured_tables": 1
+    },
+    {
+      "page": "table/SERFF_TX_random_pages 1_page587",
+      "eligible_tables": 1,
+      "measured_tables": 1
+    },
+    {
+      "page": "table/DS5795A-06_page13",
+      "eligible_tables": 1,
+      "measured_tables": 1
+    },
+    {
+      "page": "table/long-table_page5",
+      "eligible_tables": 1,
+      "measured_tables": 1
+    },
+    {
+      "page": "table/corp-q1-2025_page13",
+      "eligible_tables": 1,
+      "measured_tables": 1
+    },
+    {
+      "page": "table/1212.1661v1_page7",
+      "eligible_tables": 4,
+      "measured_tables": 4
+    },
+    {
+      "page": "table/SERFF_CA_random_pages 1_page1220",
+      "eligible_tables": 6,
+      "measured_tables": 6
+    },
+    {
+      "page": "table/SERFF_CA_random_pages 1_page2326",
+      "eligible_tables": 7,
+      "measured_tables": 7
+    },
+    {
+      "page": "table/FBLB-134215544_page114",
+      "eligible_tables": 1,
+      "measured_tables": 1
+    },
+    {
+      "page": "table/SERFF_TX_random_pages 1_page847",
+      "eligible_tables": 1,
+      "measured_tables": 1
+    },
+    {
+      "page": "table/FBLB-134215544_page113",
+      "eligible_tables": 6,
+      "measured_tables": 6
+    },
+    {
+      "page": "table/FBLB-134215544_page43",
+      "eligible_tables": 3,
+      "measured_tables": 3
+    },
+    {
+      "page": "table/SERFF_CA_random_pages 1_page822",
+      "eligible_tables": 1,
+      "measured_tables": 1
+    },
+    {
+      "page": "table/Goldman Sachs 10-k_page84",
+      "eligible_tables": 2,
+      "measured_tables": 2
+    },
+    {
+      "page": "table/Tables - Apple Def 14a_page67",
+      "eligible_tables": 1,
+      "measured_tables": 1
+    },
+    {
+      "page": "table/WU.2015.page_161.pdf_68095_page1",
+      "eligible_tables": 1,
+      "measured_tables": 1
+    },
+    {
+      "page": "table/FBLB-134215544_page98",
+      "eligible_tables": 4,
+      "measured_tables": 4
+    },
+    {
+      "page": "table/SERFF_TX_random_pages 1_page1056",
+      "eligible_tables": 5,
+      "measured_tables": 5
+    },
+    {
+      "page": "table/BRWS-134565917_page838",
+      "eligible_tables": 1,
+      "measured_tables": 1
+    },
+    {
+      "page": "table/JNPR.2018.page_212.pdf_110717_page1",
+      "eligible_tables": 1,
+      "measured_tables": 1
+    },
+    {
+      "page": "table/SERFF_CA_random_pages 1_page513",
+      "eligible_tables": 2,
+      "measured_tables": 2
+    },
+    {
+      "page": "table/Apple 10-k_page23",
+      "eligible_tables": 1,
+      "measured_tables": 1
+    },
+    {
+      "page": "table/SERFF_TX_random_pages 1_page173",
+      "eligible_tables": 5,
+      "measured_tables": 5
+    }
+  ],
+  "offline_counts": {
+    "fast": {
+      "units": 10060,
+      "tables": 17860,
+      "pages": 503,
+      "systems": 20
+    },
+    "teds": {
+      "units": 1320,
+      "tables": 2805,
+      "pages": 120,
+      "systems": 11
+    }
+  },
+  "external": {
+    "ohr-terra": {
+      "pages": 48,
+      "questions": 94,
+      "correct": {
+        "MinerU": 53,
+        "Qwen2.5-VL": 41,
+        "gt": 62
+      },
+      "mineru_minus_qwen": 0.1276595744680851,
+      "mineru_minus_qwen_ci": [
+        0.021052631578947368,
+        0.25006578947368385
+      ]
+    }
+  },
+  "supplemental": {
+    "terra:normalised_native": {
+      "pages": 20,
+      "comparisons": 200,
+      "total": 1210,
+      "correct_rewritten": 1163,
+      "correct_base": 1115,
+      "gap": 0.03966942148760331,
+      "gap_ci": [
+        0.0011819360414866034,
+        0.10098039215686275
+      ]
+    },
+    "terra:span_loss": {
+      "pages": 11,
+      "comparisons": 11,
+      "total": 56,
+      "correct_rewritten": 55,
+      "correct_base": 53,
+      "gap": 0.03571428571428571,
+      "gap_ci": [
+        0.0,
+        0.07845471521942098
+      ]
+    },
+    "terra:span_repeat": {
+      "pages": 11,
+      "comparisons": 11,
+      "total": 56,
+      "correct_rewritten": 56,
+      "correct_base": 53,
+      "gap": 0.05357142857142857,
+      "gap_ci": [
+        0.0,
+        0.11941791044776111
+      ]
+    },
+    "terra:pipe": {
+      "pages": 20,
+      "comparisons": 20,
+      "total": 121,
+      "correct_rewritten": 117,
+      "correct_base": 118,
+      "gap": -0.008264462809917356,
+      "gap_ci": [
+        -0.03000187969924812,
+        0.0
+      ]
+    },
+    "terra:header_join": {
+      "pages": 7,
+      "comparisons": 7,
+      "total": 32,
+      "correct_rewritten": 31,
+      "correct_base": 31,
+      "gap": 0.0,
+      "gap_ci": [
+        -0.09090909090909091,
+        0.09090909090909091
+      ]
+    }
+  },
+  "consensus_flagged_questions_excluded": 0,
+  "bootstrap": {
+    "reps": 2000,
+    "outer": 0,
+    "inner": 199,
+    "margin": 0.02,
+    "seed": 12497
+  },
+  "family_sensitivity": {
+    "terra": {
+      "same_family": {
+        "excluded": [
+          "openai_gpt_6_astra_reasoning_low_parse_with_layout_file"
+        ],
+        "pairs": 36,
+        "metrics": {
+          "teds": {
+            "metric_significant": 16,
+            "qa_significant": 3,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 1,
+            "reversed": 0,
+            "directional": 2,
+            "unresolved": 14,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.3333333333333333,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.004591836734693988,
+            "regret_ci": [
+              0.0,
+              0.04500986842105273
+            ],
+            "shortlist_regret": 0.006608357628765821,
+            "tau": 0.5555555555555556,
+            "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+          },
+          "teds_s": {
+            "metric_significant": 17,
+            "qa_significant": 3,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 1,
+            "reversed": 0,
+            "directional": 2,
+            "unresolved": 15,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.3333333333333333,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.004591836734693988,
+            "regret_ci": [
+              0.0,
+              0.04556140350877181
+            ],
+            "shortlist_regret": 0.014917395529640462,
+            "tau": 0.3888888888888889,
+            "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+          },
+          "grits": {
+            "metric_significant": 13,
+            "qa_significant": 3,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 1,
+            "reversed": 0,
+            "directional": 2,
+            "unresolved": 11,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.3333333333333333,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.004591836734693988,
+            "regret_ci": [
+              0.0,
+              0.04244660342717261
+            ],
+            "shortlist_regret": 0.0033041788143829197,
+            "tau": 0.611111111111111,
+            "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+          },
+          "grits_top": {
+            "metric_significant": 14,
+            "qa_significant": 3,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 1,
+            "reversed": 0,
+            "directional": 2,
+            "unresolved": 12,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.3333333333333333,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.004591836734693988,
+            "regret_ci": [
+              0.0,
+              0.04167892156862735
+            ],
+            "shortlist_regret": 0.005672983479105952,
+            "tau": 0.5555555555555556,
+            "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+          },
+          "trm": {
+            "metric_significant": 10,
+            "qa_significant": 3,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 1,
+            "reversed": 0,
+            "directional": 2,
+            "unresolved": 8,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.3333333333333333,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.004591836734693988,
+            "regret_ci": [
+              0.0,
+              0.04215715804394054
+            ],
+            "shortlist_regret": 0.0033041788143829145,
+            "tau": 0.7222222222222222,
+            "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+          },
+          "gtrm": {
+            "metric_significant": 11,
+            "qa_significant": 3,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 1,
+            "reversed": 0,
+            "directional": 2,
+            "unresolved": 9,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.3333333333333333,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.004591836734693988,
+            "regret_ci": [
+              0.0,
+              0.042169145331325264
+            ],
+            "shortlist_regret": 0.0021501457725947686,
+            "tau": 0.6666666666666666,
+            "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+          },
+          "next_page": {
+            "metric_significant": 9,
+            "qa_significant": 3,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 2,
+            "reversed": 0,
+            "directional": 1,
+            "unresolved": 8,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.6666666666666666,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.004591836734693988,
+            "regret_ci": [
+              0.0,
+              0.06670833333333309
+            ],
+            "shortlist_regret": 0.004452137998056392,
+            "tau": 0.6666666666666666,
+            "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+          },
+          "bind": {
+            "metric_significant": 8,
+            "qa_significant": 3,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 3,
+            "reversed": 0,
+            "directional": 0,
+            "unresolved": 8,
+            "equivalence_rate": 0.0,
+            "miss_rate": 1.0,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.004591836734693988,
+            "regret_ci": [
+              0.0,
+              0.045922093556523706
+            ],
+            "shortlist_regret": 0.005478620019436363,
+            "tau": 0.611111111111111,
+            "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+          },
+          "survival": {
+            "metric_significant": 14,
+            "qa_significant": 3,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 1,
+            "reversed": 0,
+            "directional": 2,
+            "unresolved": 12,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.3333333333333333,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.004591836734693988,
+            "regret_ci": [
+              0.0,
+              0.04500986842105273
+            ],
+            "shortlist_regret": 0.0033041788143829197,
+            "tau": 0.611111111111111,
+            "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+          },
+          "page_ned": {
+            "metric_significant": 18,
+            "qa_significant": 3,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 3,
+            "reversed": 0,
+            "directional": 0,
+            "unresolved": 18,
+            "equivalence_rate": 0.0,
+            "miss_rate": 1.0,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.019387755102040938,
+            "regret_ci": [
+              0.0,
+              0.10306281887755103
+            ],
+            "shortlist_regret": 0.010586734693877586,
+            "tau": 0.3333333333333333,
+            "metric_best": "google_gemini_3_flash_thinking_high_parse_with_layout_file"
+          },
+          "teds_canon": {
+            "metric_significant": 11,
+            "qa_significant": 3,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 1,
+            "reversed": 0,
+            "directional": 2,
+            "unresolved": 9,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.3333333333333333,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.004591836734693988,
+            "regret_ci": [
+              0.0,
+              0.04127970171890801
+            ],
+            "shortlist_regret": 0.0021501457725947686,
+            "tau": 0.6666666666666666,
+            "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+          }
+        }
+      },
+      "common_exclusion": {
+        "excluded": [
+          "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "openai_gpt_6_astra_reasoning_low_parse_with_layout_file"
+        ],
+        "pairs": 28,
+        "metrics": {
+          "teds": {
+            "metric_significant": 8,
+            "qa_significant": 3,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 1,
+            "reversed": 0,
+            "directional": 2,
+            "unresolved": 6,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.3333333333333333,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.019387755102040938,
+            "regret_ci": [
+              0.0,
+              0.09368421052631581
+            ],
+            "shortlist_regret": 0.009338556851311982,
+            "tau": 0.4999999999999999,
+            "metric_best": "google_gemini_3_flash_thinking_high_parse_with_layout_file"
+          },
+          "teds_s": {
+            "metric_significant": 10,
+            "qa_significant": 3,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 1,
+            "reversed": 0,
+            "directional": 2,
+            "unresolved": 8,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.3333333333333333,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.019387755102040938,
+            "regret_ci": [
+              0.0,
+              0.14697469982847328
+            ],
+            "shortlist_regret": 0.02180211370262394,
+            "tau": 0.2857142857142857,
+            "metric_best": "google_gemini_3_flash_thinking_high_parse_with_layout_file"
+          },
+          "grits": {
+            "metric_significant": 6,
+            "qa_significant": 3,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 1,
+            "reversed": 0,
+            "directional": 2,
+            "unresolved": 4,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.3333333333333333,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.005102040816326592,
+            "regret_ci": [
+              0.0,
+              0.06610158699059555
+            ],
+            "shortlist_regret": 0.004382288629737631,
+            "tau": 0.5714285714285714,
+            "metric_best": "llamaparse_agentic_plus"
+          },
+          "grits_top": {
+            "metric_significant": 7,
+            "qa_significant": 3,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 1,
+            "reversed": 0,
+            "directional": 2,
+            "unresolved": 5,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.3333333333333333,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.005102040816326592,
+            "regret_ci": [
+              0.0,
+              0.06883206831119518
+            ],
+            "shortlist_regret": 0.00793549562682218,
+            "tau": 0.4999999999999999,
+            "metric_best": "llamaparse_agentic_plus"
+          },
+          "trm": {
+            "metric_significant": 4,
+            "qa_significant": 3,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 1,
+            "reversed": 0,
+            "directional": 2,
+            "unresolved": 2,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.3333333333333333,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.005102040816326592,
+            "regret_ci": [
+              0.0,
+              0.04678990364474225
+            ],
+            "shortlist_regret": 0.004382288629737623,
+            "tau": 0.7142857142857142,
+            "metric_best": "llamaparse_agentic_plus"
+          },
+          "gtrm": {
+            "metric_significant": 5,
+            "qa_significant": 3,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 1,
+            "reversed": 0,
+            "directional": 2,
+            "unresolved": 3,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.3333333333333333,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.005102040816326592,
+            "regret_ci": [
+              0.0,
+              0.05192307692307696
+            ],
+            "shortlist_regret": 0.0026512390670554047,
+            "tau": 0.6428571428571428,
+            "metric_best": "llamaparse_agentic_plus"
+          },
+          "next_page": {
+            "metric_significant": 6,
+            "qa_significant": 3,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 2,
+            "reversed": 0,
+            "directional": 1,
+            "unresolved": 5,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.6666666666666666,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.019387755102040938,
+            "regret_ci": [
+              0.0,
+              0.09368421052631581
+            ],
+            "shortlist_regret": 0.006104227405247839,
+            "tau": 0.6428571428571428,
+            "metric_best": "google_gemini_3_flash_thinking_high_parse_with_layout_file"
+          },
+          "bind": {
+            "metric_significant": 0,
+            "qa_significant": 3,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 3,
+            "reversed": 0,
+            "directional": 0,
+            "unresolved": 0,
+            "equivalence_rate": null,
+            "miss_rate": 1.0,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.005102040816326592,
+            "regret_ci": [
+              0.0,
+              0.09508180391209832
+            ],
+            "shortlist_regret": 0.007643950437317796,
+            "tau": 0.5714285714285714,
+            "metric_best": "llamaparse_agentic_plus"
+          },
+          "survival": {
+            "metric_significant": 7,
+            "qa_significant": 3,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 1,
+            "reversed": 0,
+            "directional": 2,
+            "unresolved": 5,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.3333333333333333,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.005102040816326592,
+            "regret_ci": [
+              0.0,
+              0.07166380297823587
+            ],
+            "shortlist_regret": 0.004382288629737631,
+            "tau": 0.5714285714285714,
+            "metric_best": "llamaparse_agentic_plus"
+          },
+          "page_ned": {
+            "metric_significant": 11,
+            "qa_significant": 3,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 3,
+            "reversed": 0,
+            "directional": 0,
+            "unresolved": 11,
+            "equivalence_rate": 0.0,
+            "miss_rate": 1.0,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.019387755102040938,
+            "regret_ci": [
+              0.0,
+              0.10306281887755103
+            ],
+            "shortlist_regret": 0.013456632653061263,
+            "tau": 0.2857142857142857,
+            "metric_best": "google_gemini_3_flash_thinking_high_parse_with_layout_file"
+          },
+          "teds_canon": {
+            "metric_significant": 5,
+            "qa_significant": 3,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 1,
+            "reversed": 0,
+            "directional": 2,
+            "unresolved": 3,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.3333333333333333,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.005102040816326592,
+            "regret_ci": [
+              0.0,
+              0.05731211304746609
+            ],
+            "shortlist_regret": 0.0026512390670554047,
+            "tau": 0.6428571428571428,
+            "metric_best": "llamaparse_agentic_plus"
+          }
+        }
+      }
+    },
+    "claude": {
+      "same_family": {
+        "excluded": [
+          "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        ],
+        "pairs": 36,
+        "metrics": {
+          "teds": {
+            "metric_significant": 11,
+            "qa_significant": 6,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 5,
+            "reversed": 0,
+            "directional": 1,
+            "unresolved": 10,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.8333333333333334,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.0,
+            "regret_ci": [
+              0.0,
+              0.12254901960784315
+            ],
+            "shortlist_regret": 0.011959426627793984,
+            "tau": 0.5,
+            "metric_best": "openai_gpt_6_astra_reasoning_low_parse_with_layout_file"
+          },
+          "teds_s": {
+            "metric_significant": 13,
+            "qa_significant": 6,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 5,
+            "reversed": 0,
+            "directional": 1,
+            "unresolved": 12,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.8333333333333334,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.06377551020408168,
+            "regret_ci": [
+              0.0,
+              0.13127683080808064
+            ],
+            "shortlist_regret": 0.023451166180758026,
+            "tau": 0.2777777777777778,
+            "metric_best": "google_gemini_3_flash_thinking_high_parse_with_layout_file"
+          },
+          "grits": {
+            "metric_significant": 11,
+            "qa_significant": 6,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 3,
+            "reversed": 0,
+            "directional": 3,
+            "unresolved": 8,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.5,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.010204081632653073,
+            "regret_ci": [
+              0.0,
+              0.06854152897113888
+            ],
+            "shortlist_regret": 0.010191933916423718,
+            "tau": 0.3888888888888889,
+            "metric_best": "llamaparse_agentic_plus"
+          },
+          "grits_top": {
+            "metric_significant": 12,
+            "qa_significant": 6,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 3,
+            "reversed": 0,
+            "directional": 3,
+            "unresolved": 9,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.5,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.010204081632653073,
+            "regret_ci": [
+              0.0,
+              0.0752233201581028
+            ],
+            "shortlist_regret": 0.009098639455782322,
+            "tau": 0.4444444444444444,
+            "metric_best": "llamaparse_agentic_plus"
+          },
+          "trm": {
+            "metric_significant": 9,
+            "qa_significant": 6,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 3,
+            "reversed": 0,
+            "directional": 3,
+            "unresolved": 6,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.5,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.010204081632653073,
+            "regret_ci": [
+              0.0,
+              0.06724709181553795
+            ],
+            "shortlist_regret": 0.002994412050534504,
+            "tau": 0.7222222222222222,
+            "metric_best": "llamaparse_agentic_plus"
+          },
+          "gtrm": {
+            "metric_significant": 11,
+            "qa_significant": 6,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 3,
+            "reversed": 0,
+            "directional": 3,
+            "unresolved": 8,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.5,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.010204081632653073,
+            "regret_ci": [
+              0.0,
+              0.061578947368420955
+            ],
+            "shortlist_regret": 0.008035714285714288,
+            "tau": 0.4444444444444444,
+            "metric_best": "llamaparse_agentic_plus"
+          },
+          "next_page": {
+            "metric_significant": 12,
+            "qa_significant": 6,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 3,
+            "reversed": 0,
+            "directional": 3,
+            "unresolved": 9,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.5,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.0,
+            "regret_ci": [
+              0.0,
+              0.07441964285714274
+            ],
+            "shortlist_regret": 0.010835762876579209,
+            "tau": 0.5,
+            "metric_best": "openai_gpt_6_astra_reasoning_low_parse_with_layout_file"
+          },
+          "bind": {
+            "metric_significant": 0,
+            "qa_significant": 6,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 6,
+            "reversed": 0,
+            "directional": 0,
+            "unresolved": 0,
+            "equivalence_rate": null,
+            "miss_rate": 1.0,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.0,
+            "regret_ci": [
+              0.0,
+              0.1056767626613703
+            ],
+            "shortlist_regret": 0.0005648688046647239,
+            "tau": 0.8888888888888888,
+            "metric_best": "openai_gpt_6_astra_reasoning_low_parse_with_layout_file"
+          },
+          "survival": {
+            "metric_significant": 13,
+            "qa_significant": 6,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 3,
+            "reversed": 0,
+            "directional": 3,
+            "unresolved": 10,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.5,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.0,
+            "regret_ci": [
+              0.0,
+              0.03693444865319858
+            ],
+            "shortlist_regret": 0.009341593780369296,
+            "tau": 0.4444444444444444,
+            "metric_best": "openai_gpt_6_astra_reasoning_low_parse_with_layout_file"
+          },
+          "page_ned": {
+            "metric_significant": 17,
+            "qa_significant": 6,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 3,
+            "reversed": 1,
+            "directional": 2,
+            "unresolved": 14,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.5,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.06377551020408168,
+            "regret_ci": [
+              0.0,
+              0.2026400468994268
+            ],
+            "shortlist_regret": 0.029640427599611267,
+            "tau": 0.16666666666666666,
+            "metric_best": "google_gemini_3_flash_thinking_high_parse_with_layout_file"
+          },
+          "teds_canon": {
+            "metric_significant": 11,
+            "qa_significant": 6,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 3,
+            "reversed": 0,
+            "directional": 3,
+            "unresolved": 8,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.5,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.010204081632653073,
+            "regret_ci": [
+              0.0,
+              0.061227210884353796
+            ],
+            "shortlist_regret": 0.008035714285714288,
+            "tau": 0.4444444444444444,
+            "metric_best": "llamaparse_agentic_plus"
+          }
+        }
+      },
+      "common_exclusion": {
+        "excluded": [
+          "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "openai_gpt_6_astra_reasoning_low_parse_with_layout_file"
+        ],
+        "pairs": 28,
+        "metrics": {
+          "teds": {
+            "metric_significant": 8,
+            "qa_significant": 3,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 3,
+            "reversed": 0,
+            "directional": 0,
+            "unresolved": 8,
+            "equivalence_rate": 0.0,
+            "miss_rate": 1.0,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.0535714285714286,
+            "regret_ci": [
+              0.0,
+              0.123638888888889
+            ],
+            "shortlist_regret": 0.017939139941690975,
+            "tau": 0.3571428571428571,
+            "metric_best": "google_gemini_3_flash_thinking_high_parse_with_layout_file"
+          },
+          "teds_s": {
+            "metric_significant": 10,
+            "qa_significant": 3,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 3,
+            "reversed": 0,
+            "directional": 0,
+            "unresolved": 10,
+            "equivalence_rate": 0.0,
+            "miss_rate": 1.0,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.0535714285714286,
+            "regret_ci": [
+              0.0,
+              0.1333653846153844
+            ],
+            "shortlist_regret": 0.027204810495626838,
+            "tau": 0.14285714285714285,
+            "metric_best": "google_gemini_3_flash_thinking_high_parse_with_layout_file"
+          },
+          "grits": {
+            "metric_significant": 6,
+            "qa_significant": 3,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 3,
+            "reversed": 0,
+            "directional": 0,
+            "unresolved": 6,
+            "equivalence_rate": 0.0,
+            "miss_rate": 1.0,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.0,
+            "regret_ci": [
+              0.0,
+              0.0800925925925926
+            ],
+            "shortlist_regret": 0.014012390670553944,
+            "tau": 0.2857142857142857,
+            "metric_best": "llamaparse_agentic_plus"
+          },
+          "grits_top": {
+            "metric_significant": 7,
+            "qa_significant": 3,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 3,
+            "reversed": 0,
+            "directional": 0,
+            "unresolved": 7,
+            "equivalence_rate": 0.0,
+            "miss_rate": 1.0,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.0,
+            "regret_ci": [
+              0.0,
+              0.07876137502087173
+            ],
+            "shortlist_regret": 0.012372448979591848,
+            "tau": 0.3571428571428571,
+            "metric_best": "llamaparse_agentic_plus"
+          },
+          "trm": {
+            "metric_significant": 4,
+            "qa_significant": 3,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 3,
+            "reversed": 0,
+            "directional": 0,
+            "unresolved": 4,
+            "equivalence_rate": 0.0,
+            "miss_rate": 1.0,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.0,
+            "regret_ci": [
+              0.0,
+              0.07958295997610519
+            ],
+            "shortlist_regret": 0.0032161078717201225,
+            "tau": 0.7142857142857142,
+            "metric_best": "llamaparse_agentic_plus"
+          },
+          "gtrm": {
+            "metric_significant": 5,
+            "qa_significant": 3,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 3,
+            "reversed": 0,
+            "directional": 0,
+            "unresolved": 5,
+            "equivalence_rate": 0.0,
+            "miss_rate": 1.0,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.0,
+            "regret_ci": [
+              0.0,
+              0.0800925925925926
+            ],
+            "shortlist_regret": 0.010778061224489799,
+            "tau": 0.3571428571428571,
+            "metric_best": "llamaparse_agentic_plus"
+          },
+          "next_page": {
+            "metric_significant": 6,
+            "qa_significant": 3,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 3,
+            "reversed": 0,
+            "directional": 0,
+            "unresolved": 6,
+            "equivalence_rate": 0.0,
+            "miss_rate": 1.0,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.0535714285714286,
+            "regret_ci": [
+              0.0,
+              0.16151774008521785
+            ],
+            "shortlist_regret": 0.016253644314868813,
+            "tau": 0.3571428571428571,
+            "metric_best": "google_gemini_3_flash_thinking_high_parse_with_layout_file"
+          },
+          "bind": {
+            "metric_significant": 0,
+            "qa_significant": 3,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 3,
+            "reversed": 0,
+            "directional": 0,
+            "unresolved": 0,
+            "equivalence_rate": null,
+            "miss_rate": 1.0,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.0,
+            "regret_ci": [
+              0.0,
+              0.15223224391624188
+            ],
+            "shortlist_regret": 0.0008473032069970858,
+            "tau": 0.8571428571428571,
+            "metric_best": "llamaparse_agentic_plus"
+          },
+          "survival": {
+            "metric_significant": 7,
+            "qa_significant": 3,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 3,
+            "reversed": 0,
+            "directional": 0,
+            "unresolved": 7,
+            "equivalence_rate": 0.0,
+            "miss_rate": 1.0,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.0,
+            "regret_ci": [
+              0.0,
+              0.10002358490566034
+            ],
+            "shortlist_regret": 0.014012390670553944,
+            "tau": 0.2857142857142857,
+            "metric_best": "llamaparse_agentic_plus"
+          },
+          "page_ned": {
+            "metric_significant": 11,
+            "qa_significant": 3,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 2,
+            "reversed": 1,
+            "directional": 0,
+            "unresolved": 10,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.6666666666666666,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.0535714285714286,
+            "regret_ci": [
+              0.0,
+              0.19827586206896564
+            ],
+            "shortlist_regret": 0.0364887026239067,
+            "tau": 0.0,
+            "metric_best": "google_gemini_3_flash_thinking_high_parse_with_layout_file"
+          },
+          "teds_canon": {
+            "metric_significant": 5,
+            "qa_significant": 3,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 3,
+            "reversed": 0,
+            "directional": 0,
+            "unresolved": 5,
+            "equivalence_rate": 0.0,
+            "miss_rate": 1.0,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.0,
+            "regret_ci": [
+              0.0,
+              0.09999999999999987
+            ],
+            "shortlist_regret": 0.010778061224489799,
+            "tau": 0.3571428571428571,
+            "metric_best": "llamaparse_agentic_plus"
+          }
+        }
+      }
+    },
+    "sol": {
+      "same_family": {
+        "excluded": [
+          "openai_gpt_6_astra_reasoning_low_parse_with_layout_file"
+        ],
+        "pairs": 36,
+        "metrics": {
+          "teds": {
+            "metric_significant": 16,
+            "qa_significant": 11,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 3,
+            "reversed": 0,
+            "directional": 8,
+            "unresolved": 8,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.2727272727272727,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.022448979591836782,
+            "regret_ci": [
+              0.0,
+              0.1460059139784946
+            ],
+            "shortlist_regret": 0.01059888241010691,
+            "tau": 0.4444444444444444,
+            "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+          },
+          "teds_s": {
+            "metric_significant": 17,
+            "qa_significant": 11,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 3,
+            "reversed": 0,
+            "directional": 8,
+            "unresolved": 9,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.2727272727272727,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.022448979591836782,
+            "regret_ci": [
+              0.0,
+              0.1460059139784946
+            ],
+            "shortlist_regret": 0.014091350826044714,
+            "tau": 0.2777777777777778,
+            "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+          },
+          "grits": {
+            "metric_significant": 13,
+            "qa_significant": 11,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 6,
+            "reversed": 0,
+            "directional": 5,
+            "unresolved": 8,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.5454545454545454,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.022448979591836782,
+            "regret_ci": [
+              0.0,
+              0.14898151713515584
+            ],
+            "shortlist_regret": 0.01342322643343053,
+            "tau": 0.3888888888888889,
+            "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+          },
+          "grits_top": {
+            "metric_significant": 14,
+            "qa_significant": 11,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 6,
+            "reversed": 0,
+            "directional": 5,
+            "unresolved": 9,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.5454545454545454,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.022448979591836782,
+            "regret_ci": [
+              0.0,
+              0.14898151713515584
+            ],
+            "shortlist_regret": 0.014206754130223532,
+            "tau": 0.3333333333333333,
+            "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+          },
+          "trm": {
+            "metric_significant": 10,
+            "qa_significant": 11,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 8,
+            "reversed": 0,
+            "directional": 3,
+            "unresolved": 7,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.7272727272727273,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.022448979591836782,
+            "regret_ci": [
+              0.0,
+              0.14858163265306118
+            ],
+            "shortlist_regret": 0.013781584062196317,
+            "tau": 0.3888888888888889,
+            "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+          },
+          "gtrm": {
+            "metric_significant": 11,
+            "qa_significant": 11,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 6,
+            "reversed": 0,
+            "directional": 5,
+            "unresolved": 6,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.5454545454545454,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.022448979591836782,
+            "regret_ci": [
+              0.0,
+              0.1489795918367346
+            ],
+            "shortlist_regret": 0.015245383867832854,
+            "tau": 0.3333333333333333,
+            "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+          },
+          "next_page": {
+            "metric_significant": 9,
+            "qa_significant": 11,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 5,
+            "reversed": 0,
+            "directional": 6,
+            "unresolved": 3,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.45454545454545453,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.022448979591836782,
+            "regret_ci": [
+              0.0,
+              0.1326821261073472
+            ],
+            "shortlist_regret": 0.0071671525753158475,
+            "tau": 0.6666666666666666,
+            "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+          },
+          "bind": {
+            "metric_significant": 8,
+            "qa_significant": 11,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 9,
+            "reversed": 0,
+            "directional": 2,
+            "unresolved": 6,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.8181818181818182,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.022448979591836782,
+            "regret_ci": [
+              0.0,
+              0.14456444727041498
+            ],
+            "shortlist_regret": 0.013945578231292525,
+            "tau": 0.3888888888888889,
+            "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+          },
+          "survival": {
+            "metric_significant": 14,
+            "qa_significant": 11,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 5,
+            "reversed": 0,
+            "directional": 6,
+            "unresolved": 8,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.45454545454545453,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.022448979591836782,
+            "regret_ci": [
+              0.0,
+              0.14629314516129002
+            ],
+            "shortlist_regret": 0.01342322643343053,
+            "tau": 0.3888888888888889,
+            "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+          },
+          "page_ned": {
+            "metric_significant": 18,
+            "qa_significant": 11,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 3,
+            "reversed": 0,
+            "directional": 8,
+            "unresolved": 10,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.2727272727272727,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.0020408163265306367,
+            "regret_ci": [
+              0.0,
+              0.08445722713864287
+            ],
+            "shortlist_regret": 0.008041788143828974,
+            "tau": 0.5555555555555556,
+            "metric_best": "google_gemini_3_flash_thinking_high_parse_with_layout_file"
+          },
+          "teds_canon": {
+            "metric_significant": 11,
+            "qa_significant": 11,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 7,
+            "reversed": 0,
+            "directional": 4,
+            "unresolved": 7,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.6363636363636364,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.022448979591836782,
+            "regret_ci": [
+              0.0,
+              0.1489795918367346
+            ],
+            "shortlist_regret": 0.015245383867832854,
+            "tau": 0.3333333333333333,
+            "metric_best": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+          }
+        }
+      },
+      "common_exclusion": {
+        "excluded": [
+          "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "openai_gpt_6_astra_reasoning_low_parse_with_layout_file"
+        ],
+        "pairs": 28,
+        "metrics": {
+          "teds": {
+            "metric_significant": 8,
+            "qa_significant": 9,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 3,
+            "reversed": 0,
+            "directional": 6,
+            "unresolved": 2,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.3333333333333333,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.0020408163265306367,
+            "regret_ci": [
+              0.0,
+              0.11614583333333339
+            ],
+            "shortlist_regret": 0.010905612244897969,
+            "tau": 0.42857142857142855,
+            "metric_best": "google_gemini_3_flash_thinking_high_parse_with_layout_file"
+          },
+          "teds_s": {
+            "metric_significant": 10,
+            "qa_significant": 9,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 3,
+            "reversed": 0,
+            "directional": 6,
+            "unresolved": 4,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.3333333333333333,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.0020408163265306367,
+            "regret_ci": [
+              0.0,
+              0.1367267862107311
+            ],
+            "shortlist_regret": 0.016144314868804674,
+            "tau": 0.21428571428571427,
+            "metric_best": "google_gemini_3_flash_thinking_high_parse_with_layout_file"
+          },
+          "grits": {
+            "metric_significant": 6,
+            "qa_significant": 9,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 6,
+            "reversed": 0,
+            "directional": 3,
+            "unresolved": 3,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.6666666666666666,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.035204081632653095,
+            "regret_ci": [
+              0.0,
+              0.14461316043108705
+            ],
+            "shortlist_regret": 0.015142128279883394,
+            "tau": 0.3571428571428571,
+            "metric_best": "llamaparse_agentic_plus"
+          },
+          "grits_top": {
+            "metric_significant": 7,
+            "qa_significant": 9,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 6,
+            "reversed": 0,
+            "directional": 3,
+            "unresolved": 4,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.6666666666666666,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.035204081632653095,
+            "regret_ci": [
+              0.0,
+              0.14455445544554446
+            ],
+            "shortlist_regret": 0.016317419825072895,
+            "tau": 0.2857142857142857,
+            "metric_best": "llamaparse_agentic_plus"
+          },
+          "trm": {
+            "metric_significant": 4,
+            "qa_significant": 9,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 8,
+            "reversed": 0,
+            "directional": 1,
+            "unresolved": 3,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.8888888888888888,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.035204081632653095,
+            "regret_ci": [
+              0.0,
+              0.15193910256410248
+            ],
+            "shortlist_regret": 0.015679664723032075,
+            "tau": 0.3571428571428571,
+            "metric_best": "llamaparse_agentic_plus"
+          },
+          "gtrm": {
+            "metric_significant": 5,
+            "qa_significant": 9,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 6,
+            "reversed": 0,
+            "directional": 3,
+            "unresolved": 2,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.6666666666666666,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.035204081632653095,
+            "regret_ci": [
+              0.0,
+              0.14948809523809495
+            ],
+            "shortlist_regret": 0.017875364431486882,
+            "tau": 0.2857142857142857,
+            "metric_best": "llamaparse_agentic_plus"
+          },
+          "next_page": {
+            "metric_significant": 6,
+            "qa_significant": 9,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 5,
+            "reversed": 0,
+            "directional": 4,
+            "unresolved": 2,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.5555555555555556,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.0020408163265306367,
+            "regret_ci": [
+              0.0,
+              0.1134881726788882
+            ],
+            "shortlist_regret": 0.0057580174927113715,
+            "tau": 0.7142857142857142,
+            "metric_best": "google_gemini_3_flash_thinking_high_parse_with_layout_file"
+          },
+          "bind": {
+            "metric_significant": 0,
+            "qa_significant": 9,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 9,
+            "reversed": 0,
+            "directional": 0,
+            "unresolved": 0,
+            "equivalence_rate": null,
+            "miss_rate": 1.0,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.035204081632653095,
+            "regret_ci": [
+              0.0,
+              0.14898151713515584
+            ],
+            "shortlist_regret": 0.015925655976676386,
+            "tau": 0.3571428571428571,
+            "metric_best": "llamaparse_agentic_plus"
+          },
+          "survival": {
+            "metric_significant": 7,
+            "qa_significant": 9,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 5,
+            "reversed": 0,
+            "directional": 4,
+            "unresolved": 3,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.5555555555555556,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.035204081632653095,
+            "regret_ci": [
+              0.0,
+              0.14438358302122348
+            ],
+            "shortlist_regret": 0.015142128279883394,
+            "tau": 0.3571428571428571,
+            "metric_best": "llamaparse_agentic_plus"
+          },
+          "page_ned": {
+            "metric_significant": 11,
+            "qa_significant": 9,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 3,
+            "reversed": 0,
+            "directional": 6,
+            "unresolved": 5,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.3333333333333333,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.0020408163265306367,
+            "regret_ci": [
+              0.0,
+              0.08445722713864287
+            ],
+            "shortlist_regret": 0.009620991253644332,
+            "tau": 0.4999999999999999,
+            "metric_best": "google_gemini_3_flash_thinking_high_parse_with_layout_file"
+          },
+          "teds_canon": {
+            "metric_significant": 5,
+            "qa_significant": 9,
+            "qa_equivalent": 0,
+            "equivalent_significant": 0,
+            "missed": 7,
+            "reversed": 0,
+            "directional": 2,
+            "unresolved": 3,
+            "equivalence_rate": 0.0,
+            "miss_rate": 0.7777777777777778,
+            "equivalence_rate_ci": null,
+            "miss_rate_ci": null,
+            "regret": 0.035204081632653095,
+            "regret_ci": [
+              0.0,
+              0.14694258849557487
+            ],
+            "shortlist_regret": 0.017875364431486882,
+            "tau": 0.2857142857142857,
+            "metric_best": "llamaparse_agentic_plus"
+          }
+        }
+      }
+    }
+  }
+}

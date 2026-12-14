@@ -1,0 +1,103 @@
+{
+  "results/reader-terra.jsonl": {
+    "original_sha256": "2c03a19fe0d58af58ce3493b89b7db6b8fce68062537fcd7fd7f4f5e64859ae7",
+    "rows": 1560,
+    "omitted_field_occurrences": {
+      "end": 1554,
+      "start": 1560
+    },
+    "release_sha256": "0c770a84badf32c82f4ea023ebefe48ae37e11e3a7cda869169a795323ff3f3c"
+  },
+  "results/reader-claude.jsonl": {
+    "original_sha256": "55db3cbf84ee8eaaaee21f1de9b37c410e33ee0d308934ad2a1be826773c2dd4",
+    "rows": 1677,
+    "omitted_field_occurrences": {
+      "end": 1671,
+      "start": 1677
+    },
+    "release_sha256": "c19d4c02505713128c50efb757c753f9a86f23bc9cb1f844f79738196ab3c7a6"
+  },
+  "results/reader-flash.jsonl": {
+    "original_sha256": "b41860c968881e77ed634502c46119c096702433a69bf91ce966bb889b3a2ddc",
+    "rows": 336,
+    "omitted_field_occurrences": {
+      "end": 334,
+      "interval_s": 195,
+      "max_attempts": 195,
+      "rate_headers": 280,
+      "read_timeout_s": 195,
+      "start": 336
+    },
+    "release_sha256": "a4c15ac19894ef52bd76456a2bd9f7bedf38214fbd605d7881a88624f379807f"
+  },
+  "results/reader-sol.jsonl": {
+    "original_sha256": "4d25f0c5f07139d8b1a1d4537cccce7e4ce184edf2331430c82c87001193f08e",
+    "rows": 650,
+    "omitted_field_occurrences": {
+      "end": 646,
+      "rate_headers": 646,
+      "start": 650
+    },
+    "release_sha256": "cdec557149933b0d94e659370593c50a952567472a7951a39a63f68f0abe2cb6"
+  },
+  "results/reader-terra-supplemental.jsonl": {
+    "original_sha256": "2c993d04124138f1b5044db4797d17e89cbde7d1f1c269c3844f4da3000e38f2",
+    "rows": 249,
+    "omitted_field_occurrences": {
+      "end": 247,
+      "start": 249
+    },
+    "release_sha256": "b268a3ed510ae612752c1cc215c8713e9daa8488424bc43f181ade4d4147f357"
+  },
+  "results/extension-judge-astra.jsonl": {
+    "original_sha256": "944823943255ab537f66790d8f544e866b83e3c00cd2aedc2fbd1f36f1ebfaf0",
+    "rows": 113,
+    "omitted_field_occurrences": {
+      "end": 77,
+      "rate_headers": 77,
+      "start": 77
+    },
+    "release_sha256": "b4ba62bb55f8ca271812fda864ba0215d5045f89ba6ab1f0bce549a462a78c47"
+  },
+  "results/extension-perturb-sol56.jsonl": {
+    "original_sha256": "f039e9de187ac23a8effbd345adfa7f1119a5ebfc513f8ffec34d67715af5116",
+    "rows": 330,
+    "omitted_field_occurrences": {
+      "end": 330,
+      "rate_headers": 330,
+      "start": 330
+    },
+    "release_sha256": "fa3d31c20b4b81b5b1dfc464f2556c9a75a26fa9e1aa84fbcdc182a78b6c29fb"
+  },
+  "results/extension-perturb-terra.jsonl": {
+    "original_sha256": "b1d0761acb9899508ea4f871c0c940aaad3a643eda55a301181cbd2d726ef345",
+    "rows": 278,
+    "omitted_field_occurrences": {
+      "end": 278,
+      "rate_headers": 278,
+      "start": 278
+    },
+    "release_sha256": "0faebc53fe29309240f5c328a37c0c8c49500b73ef3be152a349c308d86c0910"
+  },
+  "results/metrics-fast.jsonl": {
+    "original_sha256": "f04e824070579bd16d851c08a525ccae592866f589d5ed738f8c42a32f5491f3",
+    "rows": 11076,
+    "omitted_field_occurrences": {
+      "message": 1016
+    },
+    "release_sha256": "5a34ca6a0b83129ddcadb3f8e4d57ac42bf48a4fd94e68c32b6a97a488753829"
+  },
+  "results/metrics-teds.jsonl": {
+    "original_sha256": "9539c61a3a91acce3fb03066f81116e05e218351514eb765d3029cd25659365b",
+    "rows": 2474,
+    "omitted_field_occurrences": {
+      "message": 1154
+    },
+    "release_sha256": "d2282de2500af874e177867fd26b99a3ec8f065c3874922a78aecc6b05d8ce97"
+  },
+  "results/ohr-terra-counts.json": {
+    "original_sha256": "f4fb4b128949613d1b030b595a4dc62dce2f1a9b8e2d8de01d5d953de72c7982",
+    "release_sha256": "6c7beefb4685e22c407fd68ced9df3321d02860b1695cf149170d5fb745bd6f8",
+    "projection": "Per-page question and correct-answer counts only."
+  }
+}

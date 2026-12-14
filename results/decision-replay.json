@@ -1,0 +1,1754 @@
+{
+  "regime": "leave-one-released-source-stem-out",
+  "selection": {
+    "terra": {
+      "teds": {
+        "qa": 0.8880090497737556,
+        "correct_table_equivalents": 196.25,
+        "versus_cal_qa": -0.009954751131221684,
+        "versus_cal_qa_ci": [
+          -0.06787748643761299,
+          0.08285753749013418
+        ],
+        "regret": 0.032579185520361986,
+        "regret_ci": [
+          0.015615371659555306,
+          0.10749288806431681
+        ],
+        "equal_document_qa": 0.9037764101517026,
+        "most_picked": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+        "most_picked_folds": 36,
+        "selection_histogram": {
+          "anthropic_opus_5_5_effort_high_parse_with_layout_file": 36
+        }
+      },
+      "gtrm": {
+        "qa": 0.8923076923076922,
+        "correct_table_equivalents": 197.2,
+        "versus_cal_qa": -0.005656108597285048,
+        "versus_cal_qa_ci": [
+          -0.06131404076573476,
+          0.07200147058823547
+        ],
+        "regret": 0.02828054298642535,
+        "regret_ci": [
+          0.007082719911667318,
+          0.12231176028970155
+        ],
+        "equal_document_qa": 0.9508137294832291,
+        "most_picked": "llamaparse_agentic_plus",
+        "most_picked_folds": 35,
+        "selection_histogram": {
+          "llamaparse_agentic_plus": 35,
+          "anthropic_opus_5_5_effort_high_parse_with_layout_file": 1
+        }
+      },
+      "next_page": {
+        "qa": 0.8880090497737556,
+        "correct_table_equivalents": 196.25,
+        "versus_cal_qa": -0.009954751131221684,
+        "versus_cal_qa_ci": [
+          -0.05218986105775382,
+          0.08287364383247933
+        ],
+        "regret": 0.032579185520361986,
+        "regret_ci": [
+          0.01381133901770568,
+          0.08508120031025793
+        ],
+        "equal_document_qa": 0.9037764101517026,
+        "most_picked": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+        "most_picked_folds": 36,
+        "selection_histogram": {
+          "anthropic_opus_5_5_effort_high_parse_with_layout_file": 36
+        }
+      },
+      "bind": {
+        "qa": 0.8880090497737556,
+        "correct_table_equivalents": 196.25,
+        "versus_cal_qa": -0.009954751131221684,
+        "versus_cal_qa_ci": [
+          -0.07427062850215117,
+          0.08889069264069255
+        ],
+        "regret": 0.032579185520361986,
+        "regret_ci": [
+          0.015938437705837895,
+          0.10302870874054955
+        ],
+        "equal_document_qa": 0.9037764101517026,
+        "most_picked": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+        "most_picked_folds": 36,
+        "selection_histogram": {
+          "anthropic_opus_5_5_effort_high_parse_with_layout_file": 36
+        }
+      },
+      "cal_qa": {
+        "qa": 0.8979638009049773,
+        "correct_table_equivalents": 198.45,
+        "versus_cal_qa": 0.0,
+        "versus_cal_qa_ci": [
+          0.0,
+          0.0
+        ],
+        "regret": 0.022624434389140302,
+        "regret_ci": [
+          0.003496503496503542,
+          0.1290246212121212
+        ],
+        "equal_document_qa": 0.9512893763629856,
+        "most_picked": "llamaparse_agentic_plus",
+        "most_picked_folds": 36,
+        "selection_histogram": {
+          "llamaparse_agentic_plus": 36
+        }
+      },
+      "incumbent": {
+        "qa": 0.8880090497737556,
+        "correct_table_equivalents": 196.25,
+        "versus_cal_qa": -0.009954751131221684,
+        "versus_cal_qa_ci": [
+          -0.05073167883211669,
+          0.09279323479484954
+        ],
+        "regret": 0.032579185520361986,
+        "regret_ci": [
+          0.015961436170212777,
+          0.07800153061224487
+        ],
+        "equal_document_qa": 0.9037764101517026,
+        "most_picked": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+        "most_picked_folds": 36,
+        "selection_histogram": {
+          "anthropic_opus_5_5_effort_high_parse_with_layout_file": 36
+        }
+      },
+      "hindsight": {
+        "qa": 0.9205882352941176,
+        "correct_table_equivalents": 203.45,
+        "versus_cal_qa": 0.022624434389140302,
+        "versus_cal_qa_ci": [
+          0.003496503496503542,
+          0.1290246212121212
+        ],
+        "regret": 0.0,
+        "regret_ci": [
+          0.0,
+          0.0
+        ],
+        "equal_document_qa": 0.967655725122627,
+        "most_picked": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+        "most_picked_folds": 25,
+        "selection_histogram": {
+          "anthropic_opus_5_5_effort_high_parse_with_layout_file": 25,
+          "llamaparse_agentic_plus": 8,
+          "oi_parser": 2,
+          "openai_gpt_6_astra_reasoning_low_parse_with_layout_file": 1
+        }
+      }
+    },
+    "claude": {
+      "teds": {
+        "qa": 0.8866515837104073,
+        "correct_table_equivalents": 195.95,
+        "versus_cal_qa": 0.017873303167420862,
+        "versus_cal_qa_ci": [
+          -0.07959717465753413,
+          0.11351539284440766
+        ],
+        "regret": 0.04999999999999993,
+        "regret_ci": [
+          0.023038456533055727,
+          0.13438185307017547
+        ],
+        "equal_document_qa": 0.8743711986920097,
+        "most_picked": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+        "most_picked_folds": 36,
+        "selection_histogram": {
+          "anthropic_opus_5_5_effort_high_parse_with_layout_file": 36
+        }
+      },
+      "gtrm": {
+        "qa": 0.8995475113122171,
+        "correct_table_equivalents": 198.8,
+        "versus_cal_qa": 0.03076923076923066,
+        "versus_cal_qa_ci": [
+          -0.08094918646694203,
+          0.11865950671860648
+        ],
+        "regret": 0.037104072398190135,
+        "regret_ci": [
+          0.009238544330775712,
+          0.12316393077931823
+        ],
+        "equal_document_qa": 0.9256793079269481,
+        "most_picked": "llamaparse_agentic_plus",
+        "most_picked_folds": 35,
+        "selection_histogram": {
+          "llamaparse_agentic_plus": 35,
+          "anthropic_opus_5_5_effort_high_parse_with_layout_file": 1
+        }
+      },
+      "next_page": {
+        "qa": 0.8866515837104073,
+        "correct_table_equivalents": 195.95,
+        "versus_cal_qa": 0.017873303167420862,
+        "versus_cal_qa_ci": [
+          -0.09170861937452322,
+          0.1123466700645599
+        ],
+        "regret": 0.04999999999999993,
+        "regret_ci": [
+          0.01912802618577084,
+          0.14966324455340735
+        ],
+        "equal_document_qa": 0.8743711986920097,
+        "most_picked": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+        "most_picked_folds": 36,
+        "selection_histogram": {
+          "anthropic_opus_5_5_effort_high_parse_with_layout_file": 36
+        }
+      },
+      "bind": {
+        "qa": 0.8866515837104073,
+        "correct_table_equivalents": 195.95,
+        "versus_cal_qa": 0.017873303167420862,
+        "versus_cal_qa_ci": [
+          -0.08862466124661247,
+          0.11397403374757731
+        ],
+        "regret": 0.04999999999999993,
+        "regret_ci": [
+          0.02269917091679589,
+          0.14852420242024209
+        ],
+        "equal_document_qa": 0.8743711986920097,
+        "most_picked": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+        "most_picked_folds": 36,
+        "selection_histogram": {
+          "anthropic_opus_5_5_effort_high_parse_with_layout_file": 36
+        }
+      },
+      "cal_qa": {
+        "qa": 0.8687782805429864,
+        "correct_table_equivalents": 192.0,
+        "versus_cal_qa": 0.0,
+        "versus_cal_qa_ci": [
+          0.0,
+          0.0
+        ],
+        "regret": 0.0678733031674208,
+        "regret_ci": [
+          0.004729411014788379,
+          0.1692227162042504
+        ],
+        "equal_document_qa": 0.9230917889010731,
+        "most_picked": "llamaparse_agentic_plus",
+        "most_picked_folds": 35,
+        "selection_histogram": {
+          "llamaparse_agentic_plus": 35,
+          "pulse_ultra_2": 1
+        }
+      },
+      "incumbent": {
+        "qa": 0.8866515837104073,
+        "correct_table_equivalents": 195.95,
+        "versus_cal_qa": 0.017873303167420862,
+        "versus_cal_qa_ci": [
+          -0.06369143081761001,
+          0.11694408206831124
+        ],
+        "regret": 0.04999999999999993,
+        "regret_ci": [
+          0.023076923076923102,
+          0.11174194847020942
+        ],
+        "equal_document_qa": 0.8743711986920097,
+        "most_picked": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+        "most_picked_folds": 36,
+        "selection_histogram": {
+          "anthropic_opus_5_5_effort_high_parse_with_layout_file": 36
+        }
+      },
+      "hindsight": {
+        "qa": 0.9366515837104072,
+        "correct_table_equivalents": 207.0,
+        "versus_cal_qa": 0.0678733031674208,
+        "versus_cal_qa_ci": [
+          0.004729411014788379,
+          0.1692227162042504
+        ],
+        "regret": 0.0,
+        "regret_ci": [
+          0.0,
+          0.0
+        ],
+        "equal_document_qa": 0.9735523899902242,
+        "most_picked": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+        "most_picked_folds": 27,
+        "selection_histogram": {
+          "anthropic_opus_5_5_effort_high_parse_with_layout_file": 27,
+          "pulse_ultra_2": 2,
+          "llamaparse_agentic_plus": 5,
+          "openai_gpt_6_astra_reasoning_low_parse_with_layout_file": 1,
+          "datalab_balanced": 1
+        }
+      }
+    }
+  },
+  "folds": [
+    {
+      "document": "1212.1661v1",
+      "test_pages": [
+        "table/1212.1661v1_page7"
+      ],
+      "test_tables": 4,
+      "calibration_tables": 217,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        }
+      }
+    },
+    {
+      "document": "1653739079",
+      "test_pages": [
+        "table/1653739079_page37"
+      ],
+      "test_tables": 1,
+      "calibration_tables": 220,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        }
+      }
+    },
+    {
+      "document": "1948bb0c-01f1-aa67-a1bd-4d54323f4f0d",
+      "test_pages": [
+        "table/1948bb0c-01f1-aa67-a1bd-4d54323f4f0d_page2"
+      ],
+      "test_tables": 1,
+      "calibration_tables": 220,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        }
+      }
+    },
+    {
+      "document": "20250401_axos_bank_sfr_correspondent_rate_sheet",
+      "test_pages": [
+        "table/20250401_Axos_Bank_SFR_Correspondent_Rate_Sheet_page1"
+      ],
+      "test_tables": 3,
+      "calibration_tables": 218,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "llamaparse_agentic_plus"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "pulse_ultra_2"
+        }
+      }
+    },
+    {
+      "document": "222876fb",
+      "test_pages": [
+        "table/222876fb_page4"
+      ],
+      "test_tables": 3,
+      "calibration_tables": 218,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "llamaparse_agentic_plus"
+        }
+      }
+    },
+    {
+      "document": "apple 10-k",
+      "test_pages": [
+        "table/Apple 10-k_page23",
+        "table/Apple 10-k_page51",
+        "table/Apple 10-k_page57",
+        "table/Apple 10-k_page43"
+      ],
+      "test_tables": 8,
+      "calibration_tables": 213,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "oi_parser"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        }
+      }
+    },
+    {
+      "document": "bls-feb-2026",
+      "test_pages": [
+        "table/bls-Feb-2026_page16"
+      ],
+      "test_tables": 1,
+      "calibration_tables": 220,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        }
+      }
+    },
+    {
+      "document": "brws-134565917",
+      "test_pages": [
+        "table/BRWS-134565917_page1100",
+        "table/BRWS-134565917_page838",
+        "table/BRWS-134565917_page841"
+      ],
+      "test_tables": 3,
+      "calibration_tables": 218,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "llamaparse_agentic_plus"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        }
+      }
+    },
+    {
+      "document": "cinf.2006.page_93.pdf_140594",
+      "test_pages": [
+        "table/CINF.2006.page_93.pdf_140594_page1"
+      ],
+      "test_tables": 1,
+      "calibration_tables": 220,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        }
+      }
+    },
+    {
+      "document": "coca cola 10-k",
+      "test_pages": [
+        "table/Coca Cola 10-k_page107"
+      ],
+      "test_tables": 2,
+      "calibration_tables": 219,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "openai_gpt_6_astra_reasoning_low_parse_with_layout_file"
+        }
+      }
+    },
+    {
+      "document": "corp-q1-2025",
+      "test_pages": [
+        "table/corp-q1-2025_page13",
+        "table/corp-q1-2025_page10"
+      ],
+      "test_tables": 2,
+      "calibration_tables": 219,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        }
+      }
+    },
+    {
+      "document": "ds5795a-06",
+      "test_pages": [
+        "table/DS5795A-06_page13",
+        "table/DS5795A-06_page4"
+      ],
+      "test_tables": 2,
+      "calibration_tables": 219,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "llamaparse_agentic_plus"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        }
+      }
+    },
+    {
+      "document": "fblb-134215544",
+      "test_pages": [
+        "table/FBLB-134215544_page154",
+        "table/FBLB-134215544_page114",
+        "table/FBLB-134215544_page113",
+        "table/FBLB-134215544_page43",
+        "table/FBLB-134215544_page98",
+        "table/FBLB-134215544_page147",
+        "table/FBLB-134215544_page19",
+        "table/FBLB-134215544_page46",
+        "table/FBLB-134215544_page16",
+        "table/FBLB-134215544_page122"
+      ],
+      "test_tables": 26,
+      "calibration_tables": 195,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "oi_parser"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        }
+      }
+    },
+    {
+      "document": "fqr-retail-blackrock-global-allocation-fund-inc",
+      "test_pages": [
+        "table/fqr-retail-blackrock-global-allocation-fund-inc_page8",
+        "table/fqr-retail-blackrock-global-allocation-fund-inc_page4"
+      ],
+      "test_tables": 4,
+      "calibration_tables": 217,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "llamaparse_agentic_plus"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "llamaparse_agentic_plus"
+        }
+      }
+    },
+    {
+      "document": "gallagherre-reinsurance-market-report-2024",
+      "test_pages": [
+        "table/gallagherre-reinsurance-market-report-2024_page20"
+      ],
+      "test_tables": 1,
+      "calibration_tables": 220,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        }
+      }
+    },
+    {
+      "document": "goldman sachs 10-k",
+      "test_pages": [
+        "table/Goldman Sachs 10-k_page85",
+        "table/Goldman Sachs 10-k_page84",
+        "table/Goldman Sachs 10-k_page122"
+      ],
+      "test_tables": 5,
+      "calibration_tables": 216,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "llamaparse_agentic_plus"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "llamaparse_agentic_plus"
+        }
+      }
+    },
+    {
+      "document": "home depot 10-k unrestricted",
+      "test_pages": [
+        "table/Home Depot 10-k unrestricted_page31",
+        "table/Home Depot 10-k unrestricted_page57",
+        "table/Home Depot 10-k unrestricted_page58"
+      ],
+      "test_tables": 6,
+      "calibration_tables": 215,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        }
+      }
+    },
+    {
+      "document": "ibm_annual_report_2018",
+      "test_pages": [
+        "table/IBM_Annual_Report_2018_page32"
+      ],
+      "test_tables": 3,
+      "calibration_tables": 218,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        }
+      }
+    },
+    {
+      "document": "jnpr.2011.page_82.pdf_110673",
+      "test_pages": [
+        "table/JNPR.2011.page_82.pdf_110673_page1"
+      ],
+      "test_tables": 1,
+      "calibration_tables": 220,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        }
+      }
+    },
+    {
+      "document": "jnpr.2018.page_212.pdf_110717",
+      "test_pages": [
+        "table/JNPR.2018.page_212.pdf_110717_page1"
+      ],
+      "test_tables": 1,
+      "calibration_tables": 220,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        }
+      }
+    },
+    {
+      "document": "llama",
+      "test_pages": [
+        "table/llama_page18"
+      ],
+      "test_tables": 1,
+      "calibration_tables": 220,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "llamaparse_agentic_plus"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "llamaparse_agentic_plus"
+        }
+      }
+    },
+    {
+      "document": "long-table",
+      "test_pages": [
+        "table/long-table_page5",
+        "table/long-table_page1"
+      ],
+      "test_tables": 2,
+      "calibration_tables": 219,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "openai_gpt_6_astra_reasoning_low_parse_with_layout_file"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        }
+      }
+    },
+    {
+      "document": "metlife-10q-20240205 unrestricted",
+      "test_pages": [
+        "table/METLIFE-10Q-20240205 unrestricted_page16"
+      ],
+      "test_tables": 1,
+      "calibration_tables": 220,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        }
+      }
+    },
+    {
+      "document": "myco hierarchical table header",
+      "test_pages": [
+        "table/myco hierarchical table header_page6"
+      ],
+      "test_tables": 2,
+      "calibration_tables": 219,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        }
+      }
+    },
+    {
+      "document": "nflx.2005.page_70.pdf_72335",
+      "test_pages": [
+        "table/NFLX.2005.page_70.pdf_72335_page1"
+      ],
+      "test_tables": 1,
+      "calibration_tables": 220,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        }
+      }
+    },
+    {
+      "document": "printablerulessection",
+      "test_pages": [
+        "table/PrintableRulesSection_page17"
+      ],
+      "test_tables": 2,
+      "calibration_tables": 219,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "llamaparse_agentic_plus"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "datalab_balanced"
+        }
+      }
+    },
+    {
+      "document": "pub-derivatives-quarterly-qtr1-2019",
+      "test_pages": [
+        "table/pub-derivatives-quarterly-qtr1-2019_page6"
+      ],
+      "test_tables": 2,
+      "calibration_tables": 219,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        }
+      }
+    },
+    {
+      "document": "serff_ca_random_pages 1",
+      "test_pages": [
+        "table/SERFF_CA_random_pages 1_page41",
+        "table/SERFF_CA_random_pages 1_page1498",
+        "table/SERFF_CA_random_pages 1_page2475",
+        "table/SERFF_CA_random_pages 1_page168",
+        "table/SERFF_CA_random_pages 1_page2248",
+        "table/SERFF_CA_random_pages 1_page965",
+        "table/SERFF_CA_random_pages 1_page1551",
+        "table/SERFF_CA_random_pages 1_page2402",
+        "table/SERFF_CA_random_pages 1_page106",
+        "table/SERFF_CA_random_pages 1_page1220",
+        "table/SERFF_CA_random_pages 1_page2326",
+        "table/SERFF_CA_random_pages 1_page822",
+        "table/SERFF_CA_random_pages 1_page513",
+        "table/SERFF_CA_random_pages 1_page46",
+        "table/SERFF_CA_random_pages 1_page2029",
+        "table/SERFF_CA_random_pages 1_page728",
+        "table/SERFF_CA_random_pages 1_page1377",
+        "table/SERFF_CA_random_pages 1_page1961",
+        "table/SERFF_CA_random_pages 1_page316",
+        "table/SERFF_CA_random_pages 1_page523",
+        "table/SERFF_CA_random_pages 1_page2930",
+        "table/SERFF_CA_random_pages 1_page1682",
+        "table/SERFF_CA_random_pages 1_page2104",
+        "table/SERFF_CA_random_pages 1_page1492",
+        "table/SERFF_CA_random_pages 1_page2867",
+        "table/SERFF_CA_random_pages 1_page283",
+        "table/SERFF_CA_random_pages 1_page2538",
+        "table/SERFF_CA_random_pages 1_page1434",
+        "table/SERFF_CA_random_pages 1_page2324",
+        "table/SERFF_CA_random_pages 1_page449",
+        "table/SERFF_CA_random_pages 1_page65",
+        "table/SERFF_CA_random_pages 1_page1226",
+        "table/SERFF_CA_random_pages 1_page1221",
+        "table/SERFF_CA_random_pages 1_page2861",
+        "table/SERFF_CA_random_pages 1_page2443"
+      ],
+      "test_tables": 73,
+      "calibration_tables": 148,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "llamaparse_agentic_plus"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "pulse_ultra_2",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "llamaparse_agentic_plus"
+        }
+      }
+    },
+    {
+      "document": "serff_interstate_random_pages 1",
+      "test_pages": [
+        "table/SERFF_Interstate_random_pages 1_page205",
+        "table/SERFF_Interstate_random_pages 1_page50",
+        "table/SERFF_Interstate_random_pages 1_page222",
+        "table/SERFF_Interstate_random_pages 1_page9",
+        "table/SERFF_Interstate_random_pages 1_page174"
+      ],
+      "test_tables": 5,
+      "calibration_tables": 216,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        }
+      }
+    },
+    {
+      "document": "serff_tx_random_pages 1",
+      "test_pages": [
+        "table/SERFF_TX_random_pages 1_page1029",
+        "table/SERFF_TX_random_pages 1_page1293",
+        "table/SERFF_TX_random_pages 1_page384",
+        "table/SERFF_TX_random_pages 1_page503",
+        "table/SERFF_TX_random_pages 1_page889",
+        "table/SERFF_TX_random_pages 1_page587",
+        "table/SERFF_TX_random_pages 1_page847",
+        "table/SERFF_TX_random_pages 1_page1056",
+        "table/SERFF_TX_random_pages 1_page173",
+        "table/SERFF_TX_random_pages 1_page1057",
+        "table/SERFF_TX_random_pages 1_page891",
+        "table/SERFF_TX_random_pages 1_page1220",
+        "table/SERFF_TX_random_pages 1_page298",
+        "table/SERFF_TX_random_pages 1_page402",
+        "table/SERFF_TX_random_pages 1_page1124",
+        "table/SERFF_TX_random_pages 1_page1209",
+        "table/SERFF_TX_random_pages 1_page434",
+        "table/SERFF_TX_random_pages 1_page1212",
+        "table/SERFF_TX_random_pages 1_page905",
+        "table/SERFF_TX_random_pages 1_page563"
+      ],
+      "test_tables": 41,
+      "calibration_tables": 180,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "pulse_ultra_2"
+        }
+      }
+    },
+    {
+      "document": "tables - apple def 14a",
+      "test_pages": [
+        "table/Tables - Apple Def 14a_page67",
+        "table/Tables - Apple Def 14a_page40"
+      ],
+      "test_tables": 2,
+      "calibration_tables": 219,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        }
+      }
+    },
+    {
+      "document": "teds paper",
+      "test_pages": [
+        "table/TEDS Paper_page2"
+      ],
+      "test_tables": 1,
+      "calibration_tables": 220,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        }
+      }
+    },
+    {
+      "document": "unm.2007.page_51.pdf_45297",
+      "test_pages": [
+        "table/UNM.2007.page_51.pdf_45297_page1"
+      ],
+      "test_tables": 1,
+      "calibration_tables": 220,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        }
+      }
+    },
+    {
+      "document": "usps 10-k",
+      "test_pages": [
+        "table/USPS 10-k_page36",
+        "table/USPS 10-k_page29",
+        "table/USPS 10-k_page49"
+      ],
+      "test_tables": 3,
+      "calibration_tables": 218,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        }
+      }
+    },
+    {
+      "document": "victoria secret 10-k",
+      "test_pages": [
+        "table/Victoria Secret 10-k_page4",
+        "table/Victoria Secret 10-k_page72",
+        "table/Victoria Secret 10-k_page54"
+      ],
+      "test_tables": 5,
+      "calibration_tables": 216,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        }
+      }
+    },
+    {
+      "document": "wu.2015.page_161.pdf_68095",
+      "test_pages": [
+        "table/WU.2015.page_161.pdf_68095_page1"
+      ],
+      "test_tables": 1,
+      "calibration_tables": 220,
+      "choices": {
+        "terra": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        },
+        "claude": {
+          "teds": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "gtrm": "llamaparse_agentic_plus",
+          "next_page": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "bind": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "cal_qa": "llamaparse_agentic_plus",
+          "incumbent": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+          "hindsight": "anthropic_opus_5_5_effort_high_parse_with_layout_file"
+        }
+      }
+    }
+  ],
+  "pages": 120,
+  "tables": 221,
+  "questions": 907,
+  "documents": 36,
+  "largest_group_pages": 35,
+  "largest_group_tables": 73,
+  "calibration_tables_range": [
+    148,
+    220
+  ],
+  "effective_table_weight_documents": 6.118126017787799,
+  "shortlist": [
+    "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+    "llamaparse_agentic_plus",
+    "openai_gpt_6_astra_reasoning_low_parse_with_layout_file",
+    "oi_parser",
+    "google_gemini_3_flash_thinking_high_parse_with_layout_file",
+    "datalab_balanced",
+    "pulse_ultra_2",
+    "upstage_dpe_v2",
+    "chandra2_vllm",
+    "glm_5_3_flash_parse_with_layout_file"
+  ],
+  "operations": {
+    "sum": {
+      "terra": {
+        "questions": 221,
+        "non_tied_qa_pairs": 985,
+        "teds_own": [
+          580,
+          840
+        ],
+        "gtrm_own": [
+          471,
+          643
+        ],
+        "common_pairs": 639,
+        "teds_agrees": 463,
+        "gtrm_agrees": 470,
+        "active_documents": 13,
+        "gtrm_minus_teds": 0.010954616588419406,
+        "gtrm_minus_teds_ci": [
+          -0.005319148936170213,
+          0.04176218990590249
+        ]
+      },
+      "claude": {
+        "questions": 221,
+        "non_tied_qa_pairs": 1021,
+        "teds_own": [
+          576,
+          885
+        ],
+        "gtrm_own": [
+          446,
+          629
+        ],
+        "common_pairs": 624,
+        "teds_agrees": 437,
+        "gtrm_agrees": 444,
+        "active_documents": 15,
+        "gtrm_minus_teds": 0.011217948717948718,
+        "gtrm_minus_teds_ci": [
+          -0.02584953615453043,
+          0.05847953216374269
+        ]
+      }
+    },
+    "difference": {
+      "terra": {
+        "questions": 221,
+        "non_tied_qa_pairs": 929,
+        "teds_own": [
+          564,
+          809
+        ],
+        "gtrm_own": [
+          438,
+          607
+        ],
+        "common_pairs": 605,
+        "teds_agrees": 435,
+        "gtrm_agrees": 437,
+        "active_documents": 12,
+        "gtrm_minus_teds": 0.003305785123966942,
+        "gtrm_minus_teds_ci": [
+          -0.023397568724962008,
+          0.027777777777777776
+        ]
+      },
+      "claude": {
+        "questions": 221,
+        "non_tied_qa_pairs": 1017,
+        "teds_own": [
+          576,
+          890
+        ],
+        "gtrm_own": [
+          462,
+          648
+        ],
+        "common_pairs": 643,
+        "teds_agrees": 456,
+        "gtrm_agrees": 460,
+        "active_documents": 15,
+        "gtrm_minus_teds": 0.006220839813374806,
+        "gtrm_minus_teds_ci": [
+          -0.02222287275565964,
+          0.060441729323308276
+        ]
+      }
+    },
+    "larger": {
+      "terra": {
+        "questions": 209,
+        "non_tied_qa_pairs": 972,
+        "teds_own": [
+          548,
+          854
+        ],
+        "gtrm_own": [
+          450,
+          647
+        ],
+        "common_pairs": 645,
+        "teds_agrees": 435,
+        "gtrm_agrees": 449,
+        "active_documents": 12,
+        "gtrm_minus_teds": 0.021705426356589147,
+        "gtrm_minus_teds_ci": [
+          -0.011562373974996638,
+          0.04316571812188133
+        ]
+      },
+      "claude": {
+        "questions": 209,
+        "non_tied_qa_pairs": 1101,
+        "teds_own": [
+          629,
+          969
+        ],
+        "gtrm_own": [
+          458,
+          657
+        ],
+        "common_pairs": 652,
+        "teds_agrees": 445,
+        "gtrm_agrees": 456,
+        "active_documents": 17,
+        "gtrm_minus_teds": 0.01687116564417178,
+        "gtrm_minus_teds_ci": [
+          -0.018928192324367963,
+          0.06484863259607287
+        ]
+      }
+    },
+    "ratio": {
+      "terra": {
+        "questions": 208,
+        "non_tied_qa_pairs": 911,
+        "teds_own": [
+          564,
+          797
+        ],
+        "gtrm_own": [
+          456,
+          618
+        ],
+        "common_pairs": 615,
+        "teds_agrees": 453,
+        "gtrm_agrees": 454,
+        "active_documents": 12,
+        "gtrm_minus_teds": 0.0016260162601626016,
+        "gtrm_minus_teds_ci": [
+          -0.03529560308972073,
+          0.020713712741703975
+        ]
+      },
+      "claude": {
+        "questions": 208,
+        "non_tied_qa_pairs": 956,
+        "teds_own": [
+          554,
+          836
+        ],
+        "gtrm_own": [
+          438,
+          618
+        ],
+        "common_pairs": 612,
+        "teds_agrees": 428,
+        "gtrm_agrees": 435,
+        "active_documents": 14,
+        "gtrm_minus_teds": 0.011437908496732025,
+        "gtrm_minus_teds_ci": [
+          -0.023627826338221483,
+          0.06230536168370939
+        ]
+      }
+    },
+    "positive": {
+      "terra": {
+        "questions": 48,
+        "non_tied_qa_pairs": 199,
+        "teds_own": [
+          124,
+          177
+        ],
+        "gtrm_own": [
+          95,
+          127
+        ],
+        "common_pairs": 126,
+        "teds_agrees": 94,
+        "gtrm_agrees": 94,
+        "active_documents": 3,
+        "gtrm_minus_teds": 0.0,
+        "gtrm_minus_teds_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "claude": {
+        "questions": 48,
+        "non_tied_qa_pairs": 296,
+        "teds_own": [
+          196,
+          258
+        ],
+        "gtrm_own": [
+          106,
+          138
+        ],
+        "common_pairs": 134,
+        "teds_agrees": 101,
+        "gtrm_agrees": 105,
+        "active_documents": 6,
+        "gtrm_minus_teds": 0.029850746268656716,
+        "gtrm_minus_teds_ci": [
+          0.0,
+          0.05405405405405406
+        ]
+      }
+    }
+  },
+  "bootstrap": {
+    "seed": 318334,
+    "draws": 4000
+  },
+  "audited_example": {
+    "page": "table/FBLB-134215544_page98",
+    "question_id": "17",
+    "gold_table_index": 2,
+    "question": "What is the sum of the values at (row \"Type 18\", column \"Building Type Factors / Peril 4\") and (row \"Type 9\", column \"Building Type Factors / Peril 4\")?",
+    "expected": "2.150",
+    "expected_operands": [
+      [
+        "Type 18",
+        "1.150"
+      ],
+      [
+        "Type 9",
+        "1.000"
+      ]
+    ],
+    "parsers": {
+      "google_gemini_3_flash_thinking_high_parse_with_layout_file": {
+        "table_index": 2,
+        "columns": [
+          {
+            "headers": [
+              "Peril 4"
+            ],
+            "operands": [
+              [
+                "Type 9",
+                "1.000"
+              ],
+              [
+                "Type 18",
+                "1.150"
+              ]
+            ]
+          },
+          {
+            "headers": [
+              "Peril 5"
+            ],
+            "operands": [
+              [
+                "Type 9",
+                "1.200"
+              ],
+              [
+                "Type 18",
+                "1.050"
+              ]
+            ]
+          }
+        ],
+        "answers": {
+          "terra": 2.15,
+          "claude": 2.25
+        },
+        "teds": 0.9928571428571429,
+        "gtrm": 0.9908564408564409
+      },
+      "pulse_ultra_2": {
+        "table_index": 2,
+        "columns": [
+          {
+            "headers": [
+              "Peril 4"
+            ],
+            "operands": [
+              [
+                "Type 9",
+                "1.000"
+              ],
+              [
+                "Type 18",
+                "1.150"
+              ]
+            ]
+          },
+          {
+            "headers": [
+              "Peril 5"
+            ],
+            "operands": [
+              [
+                "Type 9",
+                "1.200"
+              ],
+              [
+                "Type 18",
+                "1.050"
+              ]
+            ]
+          }
+        ],
+        "answers": {
+          "terra": 2.15,
+          "claude": 2.15
+        },
+        "teds": 0.9904761904761905,
+        "gtrm": 0.9935064935064934
+      }
+    }
+  },
+  "input_sha256": {
+    "data/gold.jsonl": "66129fcc9e68ae0bf40e7d41f540002ceff9bedf46d6dafff2321ba2b7ab5231",
+    "data/manifest.json": "8c1d822179aa206033cc27aa2594380dfa4953af8b4ce5166db5528736742cf8",
+    "results/questions.jsonl": "cad47796fb5915884173c518b94a0f9a08640143a0a9b8110f72075864555eed",
+    "results/terra-claude-120.json": "eb0f417bae7583364d0e8d0ab8ece26aee04c48b4d0bbbb86e371ee78c2c6745",
+    "results/metrics-teds.jsonl": "d2282de2500af874e177867fd26b99a3ec8f065c3874922a78aecc6b05d8ce97",
+    "results/metrics-fast.jsonl": "5a34ca6a0b83129ddcadb3f8e4d57ac42bf48a4fd94e68c32b6a97a488753829",
+    "results/reader-terra.jsonl": "0c770a84badf32c82f4ea023ebefe48ae37e11e3a7cda869169a795323ff3f3c",
+    "results/reader-claude.jsonl": "c19d4c02505713128c50efb757c753f9a86f23bc9cb1f844f79738196ab3c7a6",
+    "results/case-evidence.json": "7d12512f99504d2b20844e366e043f2f8b6b9bff6f73dacbefe7601c7090f34d"
+  }
+}

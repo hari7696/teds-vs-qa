@@ -1,0 +1,101 @@
+{
+  "page": "table/FBLB-134215544_page98",
+  "question_id": "17",
+  "gold_table_index": 2,
+  "question": "What is the sum of the values at (row \"Type 18\", column \"Building Type Factors / Peril 4\") and (row \"Type 9\", column \"Building Type Factors / Peril 4\")?",
+  "expected": "2.150",
+  "expected_operands": [
+    [
+      "Type 18",
+      "1.150"
+    ],
+    [
+      "Type 9",
+      "1.000"
+    ]
+  ],
+  "parsers": {
+    "google_gemini_3_flash_thinking_high_parse_with_layout_file": {
+      "table_index": 2,
+      "columns": [
+        {
+          "headers": [
+            "Peril 4"
+          ],
+          "operands": [
+            [
+              "Type 9",
+              "1.000"
+            ],
+            [
+              "Type 18",
+              "1.150"
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "Peril 5"
+          ],
+          "operands": [
+            [
+              "Type 9",
+              "1.200"
+            ],
+            [
+              "Type 18",
+              "1.050"
+            ]
+          ]
+        }
+      ],
+      "answers": {
+        "terra": 2.15,
+        "claude": 2.25
+      },
+      "teds": 0.9928571428571429,
+      "gtrm": 0.9908564408564409
+    },
+    "pulse_ultra_2": {
+      "table_index": 2,
+      "columns": [
+        {
+          "headers": [
+            "Peril 4"
+          ],
+          "operands": [
+            [
+              "Type 9",
+              "1.000"
+            ],
+            [
+              "Type 18",
+              "1.150"
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "Peril 5"
+          ],
+          "operands": [
+            [
+              "Type 9",
+              "1.200"
+            ],
+            [
+              "Type 18",
+              "1.050"
+            ]
+          ]
+        }
+      ],
+      "answers": {
+        "terra": 2.15,
+        "claude": 2.15
+      },
+      "teds": 0.9904761904761905,
+      "gtrm": 0.9935064935064934
+    }
+  }
+}

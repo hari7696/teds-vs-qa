@@ -1,0 +1,425 @@
+{
+  "gold_revision": "c09a5adbece6786e5c09eb7d9c012b22e83cadaa",
+  "result_revision": "eaebfa6dc75da2493e67c295409f9141f8287587",
+  "scorer_commit": "b109da5caef97ca6391fde4744843f61b173bc78",
+  "offline": [
+    {
+      "data_repo": "llamaindex/ParseBench",
+      "data_revision": "2805a1d940f95a203e0ae4b88be9934f7765b3fc",
+      "display_name": "Anthropic Opus 5.5 (Effort High)",
+      "documents": {
+        "chart": 568,
+        "layout": 500,
+        "table": 503,
+        "text": 508
+      },
+      "leaderboard_category": "VLM - Proprietary",
+      "pipeline": "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+      "product_type": "parse",
+      "provider_name": "anthropic_haiku",
+      "published_at": "2026-10-29",
+      "record_schema": 1,
+      "submitted_by": "llamaindex",
+      "gtrm": 94.26
+    },
+    {
+      "data_repo": "llamaindex/ParseBench",
+      "data_revision": "2805a1d940f95a203e0ae4b88be9934f7765b3fc",
+      "display_name": "LlamaParse Agentic Plus",
+      "documents": {
+        "chart": 568,
+        "layout": 500,
+        "table": 503,
+        "text": 507
+      },
+      "leaderboard_category": "LlamaParse",
+      "pipeline": "llamaparse_agentic_plus",
+      "product_type": "parse",
+      "provider_name": "llamaparse",
+      "published_at": "2026-11-02",
+      "record_schema": 1,
+      "submitted_by": "llamaindex",
+      "gtrm": 93.27
+    },
+    {
+      "data_repo": "llamaindex/ParseBench",
+      "data_revision": "2805a1d940f95a203e0ae4b88be9934f7765b3fc",
+      "display_name": "OpenAI GPT-6 Astra (Reasoning Low)",
+      "documents": {
+        "chart": 568,
+        "layout": 500,
+        "table": 503,
+        "text": 508
+      },
+      "leaderboard_category": "VLM - Proprietary",
+      "pipeline": "openai_gpt_6_astra_reasoning_low_parse_with_layout_file",
+      "product_type": "parse",
+      "provider_name": "openai",
+      "published_at": "2026-10-29",
+      "record_schema": 1,
+      "submitted_by": "llamaindex",
+      "gtrm": 93.18
+    },
+    {
+      "data_repo": "llamaindex/ParseBench",
+      "data_revision": "2805a1d940f95a203e0ae4b88be9934f7765b3fc",
+      "display_name": "oi-parser",
+      "documents": {
+        "chart": 568,
+        "layout": 497,
+        "table": 492,
+        "text": 507
+      },
+      "leaderboard_category": "Commercial - Startup APIs",
+      "pipeline": "oi_parser",
+      "product_type": "parse",
+      "provider_name": "oi_parser",
+      "published_at": "2026-10-29",
+      "record_schema": 1,
+      "submitted_by": "llamaindex",
+      "gtrm": 92.62
+    },
+    {
+      "data_repo": "llamaindex/ParseBench",
+      "data_revision": "2805a1d940f95a203e0ae4b88be9934f7765b3fc",
+      "display_name": "Google Gemini 3 Flash (Thinking High)",
+      "documents": {
+        "chart": 568,
+        "layout": 499,
+        "table": 501,
+        "text": 507
+      },
+      "leaderboard_category": "VLM - Proprietary",
+      "pipeline": "google_gemini_3_flash_thinking_high_parse_with_layout_file",
+      "product_type": "parse",
+      "provider_name": "google",
+      "published_at": "2026-10-29",
+      "record_schema": 1,
+      "submitted_by": "llamaindex",
+      "gtrm": 91.19
+    },
+    {
+      "data_repo": "llamaindex/ParseBench",
+      "data_revision": "2805a1d940f95a203e0ae4b88be9934f7765b3fc",
+      "display_name": "Datalab Balanced",
+      "documents": {
+        "chart": 568,
+        "layout": 500,
+        "table": 503,
+        "text": 508
+      },
+      "leaderboard_category": "Commercial - Startup APIs",
+      "pipeline": "datalab_balanced",
+      "product_type": "parse",
+      "provider_name": "datalab",
+      "published_at": "2026-10-29",
+      "record_schema": 1,
+      "submitted_by": "llamaindex",
+      "gtrm": 91.02
+    },
+    {
+      "data_repo": "llamaindex/ParseBench",
+      "data_revision": "2805a1d940f95a203e0ae4b88be9934f7765b3fc",
+      "display_name": "Pulse Ultra 2",
+      "documents": {
+        "chart": 565,
+        "layout": 495,
+        "table": 500,
+        "text": 504
+      },
+      "leaderboard_category": "Commercial - Startup APIs",
+      "pipeline": "pulse_ultra_2",
+      "product_type": "parse",
+      "provider_name": "pulse",
+      "published_at": "2026-10-29",
+      "record_schema": 1,
+      "submitted_by": "llamaindex",
+      "gtrm": 90.35
+    },
+    {
+      "data_repo": "llamaindex/ParseBench",
+      "data_revision": "2805a1d940f95a203e0ae4b88be9934f7765b3fc",
+      "display_name": "Upstage Document Parse 2 (Enhanced)",
+      "documents": {
+        "chart": 568,
+        "layout": 500,
+        "table": 503,
+        "text": 508
+      },
+      "leaderboard_category": "VLM - Proprietary",
+      "pipeline": "upstage_dpe_v2",
+      "product_type": "parse",
+      "provider_name": "upstage",
+      "published_at": "2026-10-29",
+      "record_schema": 1,
+      "submitted_by": "llamaindex",
+      "gtrm": 89.48
+    },
+    {
+      "data_repo": "llamaindex/ParseBench",
+      "data_revision": "2805a1d940f95a203e0ae4b88be9934f7765b3fc",
+      "display_name": "Chandra-ocr-2",
+      "documents": {
+        "chart": 568,
+        "layout": 500,
+        "table": 503,
+        "text": 508
+      },
+      "leaderboard_category": "VLM - Open Weight",
+      "pipeline": "chandra2_vllm",
+      "product_type": "parse",
+      "provider_name": "chandra2",
+      "published_at": "2026-10-29",
+      "record_schema": 1,
+      "submitted_by": "llamaindex",
+      "gtrm": 89.2
+    },
+    {
+      "data_repo": "llamaindex/ParseBench",
+      "data_revision": "2805a1d940f95a203e0ae4b88be9934f7765b3fc",
+      "display_name": "GLM-5.3 Flash",
+      "documents": {
+        "chart": 568,
+        "layout": 500,
+        "table": 502,
+        "text": 508
+      },
+      "leaderboard_category": "VLM - Proprietary",
+      "pipeline": "glm_5_3_flash_parse_with_layout_file",
+      "product_type": "parse",
+      "provider_name": "glm_zai",
+      "published_at": "2026-10-29",
+      "record_schema": 1,
+      "submitted_by": "llamaindex",
+      "gtrm": 89.19
+    },
+    {
+      "data_repo": "llamaindex/ParseBench",
+      "data_revision": "2805a1d940f95a203e0ae4b88be9934f7765b3fc",
+      "display_name": "anyformat (Standard)",
+      "documents": {
+        "chart": 566,
+        "layout": 496,
+        "table": 503,
+        "text": 503
+      },
+      "leaderboard_category": "Commercial - Startup APIs",
+      "pipeline": "anyformat_standard",
+      "product_type": "parse",
+      "provider_name": "anyformat",
+      "published_at": "2026-10-29",
+      "record_schema": 1,
+      "submitted_by": "llamaindex",
+      "gtrm": 86.84
+    },
+    {
+      "data_repo": "llamaindex/ParseBench",
+      "data_revision": "2805a1d940f95a203e0ae4b88be9934f7765b3fc",
+      "display_name": "Databricks AI Parse",
+      "documents": {
+        "chart": 568,
+        "layout": 500,
+        "table": 503,
+        "text": 508
+      },
+      "leaderboard_category": "Commercial - IDP",
+      "pipeline": "databricks_ai_parse",
+      "product_type": "parse",
+      "provider_name": "databricks_ai_parse",
+      "published_at": "2026-10-29",
+      "record_schema": 1,
+      "submitted_by": "llamaindex",
+      "gtrm": 86.46
+    },
+    {
+      "data_repo": "llamaindex/ParseBench",
+      "data_revision": "2805a1d940f95a203e0ae4b88be9934f7765b3fc",
+      "display_name": "Infinity-Parser2-Pro",
+      "documents": {
+        "chart": 568,
+        "layout": 500,
+        "table": 503,
+        "text": 506
+      },
+      "leaderboard_category": "VLM - Open Weight",
+      "pipeline": "infinity_parser2_pro",
+      "product_type": "parse",
+      "provider_name": "infinity_parser2",
+      "published_at": "2026-11-03",
+      "record_schema": 1,
+      "submitted_by": "llamaindex",
+      "gtrm": 86.39
+    },
+    {
+      "data_repo": "llamaindex/ParseBench",
+      "data_revision": "2805a1d940f95a203e0ae4b88be9934f7765b3fc",
+      "display_name": "KDL-Frontier-Parser-nano-v2",
+      "documents": {
+        "chart": 568,
+        "layout": 500,
+        "table": 503,
+        "text": 508
+      },
+      "leaderboard_category": "VLM - Open Weight",
+      "pipeline": "kdl_frontier_nano_v2",
+      "product_type": "parse",
+      "provider_name": "kdl_frontier_nano",
+      "published_at": "2026-11-02",
+      "record_schema": 1,
+      "submitted_by": "llamaindex",
+      "gtrm": 86.19
+    },
+    {
+      "data_repo": "llamaindex/ParseBench",
+      "data_revision": "2805a1d940f95a203e0ae4b88be9934f7765b3fc",
+      "display_name": "Azure Document Intelligence (Layout)",
+      "documents": {
+        "chart": 568,
+        "layout": 500,
+        "table": 503,
+        "text": 507
+      },
+      "leaderboard_category": "Commercial - IDP",
+      "pipeline": "azure_di_layout",
+      "product_type": "parse",
+      "provider_name": "azure_document_intelligence",
+      "published_at": "2026-10-29",
+      "record_schema": 1,
+      "submitted_by": "llamaindex",
+      "gtrm": 85.97
+    },
+    {
+      "data_repo": "llamaindex/ParseBench",
+      "data_revision": "2805a1d940f95a203e0ae4b88be9934f7765b3fc",
+      "display_name": "Extend (2.0)",
+      "documents": {
+        "chart": 568,
+        "layout": 500,
+        "table": 503,
+        "text": 508
+      },
+      "leaderboard_category": "Commercial - Startup APIs",
+      "pipeline": "extend_parse_2",
+      "product_type": "parse",
+      "provider_name": "extend_parse",
+      "published_at": "2026-10-29",
+      "record_schema": 1,
+      "submitted_by": "llamaindex",
+      "gtrm": 85.26
+    },
+    {
+      "data_repo": "llamaindex/ParseBench",
+      "data_revision": "2805a1d940f95a203e0ae4b88be9934f7765b3fc",
+      "display_name": "Dots.mocr",
+      "documents": {
+        "chart": 568,
+        "layout": 500,
+        "table": 501,
+        "text": 508
+      },
+      "leaderboard_category": "VLM - Open Weight",
+      "pipeline": "dots_ocr_1_5_parse",
+      "product_type": "parse",
+      "provider_name": "dots_ocr_parse",
+      "published_at": "2026-10-29",
+      "record_schema": 1,
+      "submitted_by": "llamaindex",
+      "gtrm": 85.03
+    },
+    {
+      "data_repo": "llamaindex/ParseBench",
+      "data_revision": "2805a1d940f95a203e0ae4b88be9934f7765b3fc",
+      "display_name": "Reducto (r-1)",
+      "documents": {
+        "chart": 568,
+        "layout": 500,
+        "table": 502,
+        "text": 508
+      },
+      "leaderboard_category": "Commercial - Startup APIs",
+      "pipeline": "reducto_r1",
+      "product_type": "parse",
+      "provider_name": "reducto",
+      "published_at": "2026-10-29",
+      "record_schema": 1,
+      "submitted_by": "llamaindex",
+      "gtrm": 85.0
+    },
+    {
+      "data_repo": "llamaindex/ParseBench",
+      "data_revision": "2805a1d940f95a203e0ae4b88be9934f7765b3fc",
+      "display_name": "LightOnOCR-3-1B",
+      "documents": {
+        "chart": 568,
+        "layout": 499,
+        "table": 502,
+        "text": 506
+      },
+      "leaderboard_category": "VLM - Open Weight",
+      "pipeline": "lightonocr3_1b_vllm",
+      "product_type": "parse",
+      "provider_name": "lightonocr3",
+      "published_at": "2026-10-29",
+      "record_schema": 1,
+      "submitted_by": "llamaindex",
+      "gtrm": 84.82
+    },
+    {
+      "data_repo": "llamaindex/ParseBench",
+      "data_revision": "2805a1d940f95a203e0ae4b88be9934f7765b3fc",
+      "display_name": "Nemotron-3.5-Parse",
+      "documents": {
+        "chart": 568,
+        "layout": 500,
+        "table": 503,
+        "text": 508
+      },
+      "leaderboard_category": "VLM - Open Weight",
+      "pipeline": "nemotron_parse_3_5_sdk",
+      "product_type": "parse",
+      "provider_name": "nemotron_parse_3_5",
+      "published_at": "2026-10-29",
+      "record_schema": 1,
+      "submitted_by": "llamaindex",
+      "gtrm": 84.62
+    }
+  ],
+  "qa": [
+    "anthropic_opus_5_5_effort_high_parse_with_layout_file",
+    "llamaparse_agentic_plus",
+    "openai_gpt_6_astra_reasoning_low_parse_with_layout_file",
+    "oi_parser",
+    "google_gemini_3_flash_thinking_high_parse_with_layout_file",
+    "datalab_balanced",
+    "pulse_ultra_2",
+    "upstage_dpe_v2",
+    "chandra2_vllm",
+    "glm_5_3_flash_parse_with_layout_file",
+    "azure_di_layout"
+  ],
+  "sha256": {
+    "gold.jsonl": "66129fcc9e68ae0bf40e7d41f540002ceff9bedf46d6dafff2321ba2b7ab5231",
+    "pipelines.jsonl": "9f545e07d58c91ff9abc224f9cfda095c7e82823a0434b67c50eff117ebff0c3",
+    "leaderboard.csv": "cd4317ae840268a1ca6e3916e442a800e99c773edcc70c39edb1404131db24ec",
+    "results/anthropic_opus_5_5_effort_high_parse_with_layout_file/table.jsonl": "ab2d972c9495f3fa6a3567d0b1f9a5c93196cd1822d8e8d4ae724b4ab7502edb",
+    "results/llamaparse_agentic_plus/table.jsonl": "cd963355dda73c01e0375c8826a350146fb577d4b04d7ff32a96cfbcac5167df",
+    "results/openai_gpt_6_astra_reasoning_low_parse_with_layout_file/table.jsonl": "1818da05353152d406101dd9812342e4308920322e4073424d989f69ea0ada32",
+    "results/oi_parser/table.jsonl": "6e1646fe1b3301d748034246ba3b7b600818f4c71139b1a133a0e49379475b70",
+    "results/google_gemini_3_flash_thinking_high_parse_with_layout_file/table.jsonl": "737a2c3f2f7c6e7aec0760504150c904f86ce7469ca12ac2c94643efbb086729",
+    "results/datalab_balanced/table.jsonl": "3b4462955da1c791bf2997c04db2066f4937e64b0f753e76f25f5a0ea91a7c3a",
+    "results/pulse_ultra_2/table.jsonl": "2818186ebea1aec9632f9fdf0fcf75d8045f2413ce2d047fb6e785534c7b22da",
+    "results/upstage_dpe_v2/table.jsonl": "d830ec1766820b66c18a65962796d2a2a796d66b9a3e36a9593af484f37a69cf",
+    "results/chandra2_vllm/table.jsonl": "d518509104fcd1c57dfa4a3f0f2dfc2fdd52ac4513a8ca427cf72b62952a1782",
+    "results/glm_5_3_flash_parse_with_layout_file/table.jsonl": "79e78f095c4de4cb9858051f920165194d4110908c7d6453ffcf748a7673811c",
+    "results/anyformat_standard/table.jsonl": "27fc026564e1babfe8ef8f773b1f5eb928fcfe8a717fe6f1889bb7bf8df74bfb",
+    "results/databricks_ai_parse/table.jsonl": "7eeeebfb772cd2dde95ceb587072ed6a6e5d32942183f9cc8fc1ef231e907003",
+    "results/infinity_parser2_pro/table.jsonl": "d9c22af0c2ae57b744e1f8583226e11228ff87e4b873615a7bc953ff9686b854",
+    "results/kdl_frontier_nano_v2/table.jsonl": "b0b4bc8ee1235b5b06f421598c7cb38976fdaed73817ce3f76363846c31e4032",
+    "results/azure_di_layout/table.jsonl": "e8bcacc211b319f0a33dba2c016826d038ef5c99ae2dc3409ce367d89560b908",
+    "results/extend_parse_2/table.jsonl": "c1bf13ed76540f9438c3c1060bbe2bc8843ab5fdda32b0585aa544dfe893eb2d",
+    "results/dots_ocr_1_5_parse/table.jsonl": "24cac1c2e4152584c2083247b0b307d09d4701374f0f82d4e77ce527b200bce7",
+    "results/reducto_r1/table.jsonl": "70e5913341b1d887f43ce4422261dd7041946559f672271085f4f8e02a8e024d",
+    "results/lightonocr3_1b_vllm/table.jsonl": "c6dd2e3e8fe517a9e63597be56f097e2721377277720050723c6c533609b16a5",
+    "results/nemotron_parse_3_5_sdk/table.jsonl": "be93a9332fae921d8b39d7345ba32272aa93609eabf222a2894c320da3892bc9"
+  }
+}
